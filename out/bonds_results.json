@@ -1,0 +1,899 @@
+{
+  "Q20": {
+    "note": "倍率为“3人基础效果”在对应场景下的伤害/属性倍率（相对无盟约=1），不含装备、技能倍率、6人额外效果。",
+    "bonds": {
+      "炎": {
+        "L0": 1.23,
+        "L50": 1.68,
+        "L100": 2.13,
+        "L150": 2.58,
+        "L200": 3.03,
+        "layers_to_double": 136.66666666666669,
+        "gain_per_100_layers_abs": 0.8999999999999999,
+        "gain_per_100_layers_rel_at_L100": 0.4225352112676056,
+        "gain_15_layers_rel_at_L100": 0.06338028169014084,
+        "gain_15_layers_rel_at_L50": 0.08035714285714285
+      },
+      "谢拉格(对寒冷/冻结)": {
+        "L0": 1.35,
+        "L50": 1.85,
+        "L100": 2.35,
+        "L150": 2.85,
+        "L200": 3.35,
+        "layers_to_double": 135.0,
+        "gain_per_100_layers_abs": 1.0,
+        "gain_per_100_layers_rel_at_L100": 0.425531914893617,
+        "gain_15_layers_rel_at_L100": 0.06382978723404255,
+        "gain_15_layers_rel_at_L50": 0.08108108108108107
+      },
+      "谢拉格(基础增伤)": {
+        "L0": 1.25,
+        "L50": 1.25,
+        "L100": 1.25,
+        "L150": 1.25,
+        "L200": 1.25
+      },
+      "维多利亚(携带装备)": {
+        "L0": 1.25,
+        "L50": 1.65,
+        "L100": 2.05,
+        "L150": 2.45,
+        "L200": 2.85,
+        "layers_to_double": 156.25,
+        "gain_per_100_layers_abs": 0.8,
+        "gain_per_100_layers_rel_at_L100": 0.39024390243902446,
+        "gain_15_layers_rel_at_L100": 0.05853658536585366,
+        "gain_15_layers_rel_at_L50": 0.07272727272727272
+      },
+      "莱塔尼亚": {
+        "L0": 1.3,
+        "L50": 1.8,
+        "L100": 2.3,
+        "L150": 2.8,
+        "L200": 3.3,
+        "layers_to_double": 130.0,
+        "gain_per_100_layers_abs": 1.0,
+        "gain_per_100_layers_rel_at_L100": 0.4347826086956522,
+        "gain_15_layers_rel_at_L100": 0.06521739130434782,
+        "gain_15_layers_rel_at_L50": 0.08333333333333333
+      },
+      "卡西米尔(叠满部署增攻)": {
+        "L0": 1.5,
+        "L50": 2.0,
+        "L100": 2.5,
+        "L150": 3.0,
+        "L200": 3.5,
+        "layers_to_double": 150.0,
+        "gain_per_100_layers_abs": 1.0,
+        "gain_per_100_layers_rel_at_L100": 0.4,
+        "gain_15_layers_rel_at_L100": 0.06,
+        "gain_15_layers_rel_at_L50": 0.075
+      },
+      "乌萨斯(攻击力)": {
+        "L0": 1.35,
+        "L50": 1.725,
+        "L100": 2.1,
+        "L150": 2.475,
+        "L200": 2.85,
+        "layers_to_double": 180.00000000000003,
+        "gain_per_100_layers_abs": 0.75,
+        "gain_per_100_layers_rel_at_L100": 0.35714285714285715,
+        "gain_15_layers_rel_at_L100": 0.05357142857142856,
+        "gain_15_layers_rel_at_L50": 0.06521739130434781
+      },
+      "乌萨斯(生命值)": {
+        "L0": 1.1,
+        "L50": 1.25,
+        "L100": 1.4000000000000001,
+        "L150": 1.55,
+        "L200": 1.7000000000000002
+      },
+      "阿戈尔(生命值)": {
+        "L0": 1.35,
+        "L50": 1.85,
+        "L100": 2.35,
+        "L150": 2.85,
+        "L200": 3.35,
+        "layers_to_double": 135.0,
+        "gain_per_100_layers_abs": 1.0,
+        "gain_per_100_layers_rel_at_L100": 0.425531914893617,
+        "gain_15_layers_rel_at_L100": 0.06382978723404255,
+        "gain_15_layers_rel_at_L50": 0.08108108108108107
+      },
+      "叙拉古(攻速窗口, 相对100攻速)": {
+        "L0": 1.25,
+        "L50": 1.65,
+        "L100": 2.05,
+        "L150": 2.45,
+        "L200": 2.85,
+        "layers_to_double": 156.25,
+        "gain_per_100_layers_abs": 0.8,
+        "gain_per_100_layers_rel_at_L100": 0.39024390243902446,
+        "gain_15_layers_rel_at_L100": 0.05853658536585366,
+        "gain_15_layers_rel_at_L50": 0.07272727272727272
+      },
+      "伊比利亚(6人满层DoT, 倍率/秒)": {
+        "L0": 2.2,
+        "L50": 2.8000000000000003,
+        "L100": 3.4000000000000004,
+        "L150": 4.0,
+        "L200": 4.6,
+        "layers_to_double": 183.33333333333334,
+        "gain_per_100_layers_abs": 1.2,
+        "gain_per_100_layers_rel_at_L100": 0.3529411764705882,
+        "gain_15_layers_rel_at_L100": 0.05294117647058823,
+        "gain_15_layers_rel_at_L50": 0.06428571428571428
+      }
+    }
+  },
+  "Q21": {
+    "formula": "外援单卡相对核心单卡的基础战力 r > M(L)*E6 时，6核心+2外援优于8核心；M为3人基础倍率，E6为6人效果折算倍率。",
+    "threshold_table": {
+      "炎": {
+        "L0": {
+          "M": 1.23,
+          "r_star_E1": 1.23,
+          "r_star_E1.15": 1.4144999999999999,
+          "r_star_E1.3": 1.599
+        },
+        "L50": {
+          "M": 1.68,
+          "r_star_E1": 1.68,
+          "r_star_E1.15": 1.9319999999999997,
+          "r_star_E1.3": 2.184
+        },
+        "L100": {
+          "M": 2.13,
+          "r_star_E1": 2.13,
+          "r_star_E1.15": 2.4494999999999996,
+          "r_star_E1.3": 2.769
+        },
+        "L150": {
+          "M": 2.58,
+          "r_star_E1": 2.58,
+          "r_star_E1.15": 2.9669999999999996,
+          "r_star_E1.3": 3.354
+        }
+      },
+      "谢拉格(对寒冷/冻结)": {
+        "L0": {
+          "M": 1.35,
+          "r_star_E1": 1.35,
+          "r_star_E1.15": 1.5525,
+          "r_star_E1.3": 1.7550000000000001
+        },
+        "L50": {
+          "M": 1.85,
+          "r_star_E1": 1.85,
+          "r_star_E1.15": 2.1275,
+          "r_star_E1.3": 2.4050000000000002
+        },
+        "L100": {
+          "M": 2.35,
+          "r_star_E1": 2.35,
+          "r_star_E1.15": 2.7024999999999997,
+          "r_star_E1.3": 3.055
+        },
+        "L150": {
+          "M": 2.85,
+          "r_star_E1": 2.85,
+          "r_star_E1.15": 3.2775,
+          "r_star_E1.3": 3.705
+        }
+      },
+      "维多利亚(携带装备)": {
+        "L0": {
+          "M": 1.25,
+          "r_star_E1": 1.25,
+          "r_star_E1.15": 1.4375,
+          "r_star_E1.3": 1.625
+        },
+        "L50": {
+          "M": 1.65,
+          "r_star_E1": 1.65,
+          "r_star_E1.15": 1.8974999999999997,
+          "r_star_E1.3": 2.145
+        },
+        "L100": {
+          "M": 2.05,
+          "r_star_E1": 2.05,
+          "r_star_E1.15": 2.3574999999999995,
+          "r_star_E1.3": 2.665
+        },
+        "L150": {
+          "M": 2.45,
+          "r_star_E1": 2.45,
+          "r_star_E1.15": 2.8175,
+          "r_star_E1.3": 3.1850000000000005
+        }
+      },
+      "莱塔尼亚": {
+        "L0": {
+          "M": 1.3,
+          "r_star_E1": 1.3,
+          "r_star_E1.15": 1.4949999999999999,
+          "r_star_E1.3": 1.6900000000000002
+        },
+        "L50": {
+          "M": 1.8,
+          "r_star_E1": 1.8,
+          "r_star_E1.15": 2.07,
+          "r_star_E1.3": 2.3400000000000003
+        },
+        "L100": {
+          "M": 2.3,
+          "r_star_E1": 2.3,
+          "r_star_E1.15": 2.6449999999999996,
+          "r_star_E1.3": 2.9899999999999998
+        },
+        "L150": {
+          "M": 2.8,
+          "r_star_E1": 2.8,
+          "r_star_E1.15": 3.2199999999999998,
+          "r_star_E1.3": 3.6399999999999997
+        }
+      },
+      "卡西米尔(叠满部署增攻)": {
+        "L0": {
+          "M": 1.5,
+          "r_star_E1": 1.5,
+          "r_star_E1.15": 1.7249999999999999,
+          "r_star_E1.3": 1.9500000000000002
+        },
+        "L50": {
+          "M": 2.0,
+          "r_star_E1": 2.0,
+          "r_star_E1.15": 2.3,
+          "r_star_E1.3": 2.6
+        },
+        "L100": {
+          "M": 2.5,
+          "r_star_E1": 2.5,
+          "r_star_E1.15": 2.875,
+          "r_star_E1.3": 3.25
+        },
+        "L150": {
+          "M": 3.0,
+          "r_star_E1": 3.0,
+          "r_star_E1.15": 3.4499999999999997,
+          "r_star_E1.3": 3.9000000000000004
+        }
+      },
+      "乌萨斯(攻击力)": {
+        "L0": {
+          "M": 1.35,
+          "r_star_E1": 1.35,
+          "r_star_E1.15": 1.5525,
+          "r_star_E1.3": 1.7550000000000001
+        },
+        "L50": {
+          "M": 1.725,
+          "r_star_E1": 1.725,
+          "r_star_E1.15": 1.98375,
+          "r_star_E1.3": 2.2425
+        },
+        "L100": {
+          "M": 2.1,
+          "r_star_E1": 2.1,
+          "r_star_E1.15": 2.415,
+          "r_star_E1.3": 2.7300000000000004
+        },
+        "L150": {
+          "M": 2.475,
+          "r_star_E1": 2.475,
+          "r_star_E1.15": 2.84625,
+          "r_star_E1.3": 3.2175000000000002
+        }
+      },
+      "阿戈尔(生命值)": {
+        "L0": {
+          "M": 1.35,
+          "r_star_E1": 1.35,
+          "r_star_E1.15": 1.5525,
+          "r_star_E1.3": 1.7550000000000001
+        },
+        "L50": {
+          "M": 1.85,
+          "r_star_E1": 1.85,
+          "r_star_E1.15": 2.1275,
+          "r_star_E1.3": 2.4050000000000002
+        },
+        "L100": {
+          "M": 2.35,
+          "r_star_E1": 2.35,
+          "r_star_E1.15": 2.7024999999999997,
+          "r_star_E1.3": 3.055
+        },
+        "L150": {
+          "M": 2.85,
+          "r_star_E1": 2.85,
+          "r_star_E1.15": 3.2775,
+          "r_star_E1.3": 3.705
+        }
+      }
+    }
+  },
+  "Q22": {
+    "M_by_L": {
+      "L0": 1.1,
+      "L50": 1.7000000000000002,
+      "L100": 2.3
+    },
+    "break_even_penetration": {
+      "L0_n4": {
+        "b1.0": 0.9545454545454545,
+        "b1.2": 0.9956709956709954
+      },
+      "L0_n5": {
+        "b1.0": 0.9454545454545454,
+        "b1.2": 0.9764309764309762
+      },
+      "L0_n6": {
+        "b1.0": 0.9393939393939393,
+        "b1.2": 0.9641873278236915
+      },
+      "L0_n7": {
+        "b1.0": 0.9350649350649349,
+        "b1.2": 0.9557109557109557
+      },
+      "L0_n8": {
+        "b1.0": 0.9318181818181817,
+        "b1.2": 0.9494949494949493
+      },
+      "L50_n4": {
+        "b1.0": 0.7941176470588235,
+        "b1.2": 0.8123249299719887
+      },
+      "L50_n5": {
+        "b1.0": 0.7529411764705882,
+        "b1.2": 0.7625272331154683
+      },
+      "L50_n6": {
+        "b1.0": 0.7254901960784313,
+        "b1.2": 0.730837789661319
+      },
+      "L50_n7": {
+        "b1.0": 0.7058823529411764,
+        "b1.2": 0.7088989441930618
+      },
+      "L50_n8": {
+        "b1.0": 0.6911764705882353,
+        "b1.2": 0.6928104575163399
+      },
+      "L100_n4": {
+        "b1.0": 0.717391304347826,
+        "b1.2": 0.7246376811594203
+      },
+      "L100_n5": {
+        "b1.0": 0.6608695652173913,
+        "b1.2": 0.6602254428341384
+      },
+      "L100_n6": {
+        "b1.0": 0.6231884057971014,
+        "b1.2": 0.619235836627141
+      },
+      "L100_n7": {
+        "b1.0": 0.5962732919254659,
+        "b1.2": 0.5908584169453736
+      },
+      "L100_n8": {
+        "b1.0": 0.5760869565217391,
+        "b1.2": 0.5700483091787439
+      }
+    },
+    "penetration_examples": {
+      "phys_DEF_over_ATK_0.3": 1.1285714285714288,
+      "phys_DEF_over_ATK_0.5": 1.3,
+      "phys_DEF_over_ATK_0.667": 1.6009009009009012,
+      "phys_DEF_over_ATK_0.8": 2.2000000000000006,
+      "arts_RES_0": 1.0,
+      "arts_RES_30": 1.1285714285714288,
+      "arts_RES_50": 1.3,
+      "arts_RES_70": 1.6999999999999997,
+      "note": "物理：伤害=max(ATK-DEF,5%ATK)；无视30%防御后=max(0.7ATK? 实为 ATK-0.7DEF,5%ATK)，比值P。法术：RES为百分比，无视30%抗性。"
+    },
+    "examples_D3_over_D2": {
+      "n5_DEFd0.3": 1.7077067669172936,
+      "n5_DEFd0.5": 1.9671052631578947,
+      "n5_DEFd0.667": 2.4224158368895217,
+      "n6_DEFd0.3": 1.810963455149502,
+      "n6_DEFd0.5": 2.0860465116279068,
+      "n6_DEFd0.667": 2.5688874921433067,
+      "n8_DEFd0.3": 1.9590296495956876,
+      "n8_DEFd0.5": 2.2566037735849056,
+      "n8_DEFd0.667": 2.7789223185449603
+    }
+  },
+  "Q23": {
+    "by_activation_round": {
+      "1": {
+        "rests_remaining": 14,
+        "layers_2person_per_bond": 28,
+        "layers_3person_per_bond": 56,
+        "extra_from_3rd_per_bond": 28,
+        "extra_with_k_active_bonds_k3": 84
+      },
+      "2": {
+        "rests_remaining": 13,
+        "layers_2person_per_bond": 26,
+        "layers_3person_per_bond": 52,
+        "extra_from_3rd_per_bond": 26,
+        "extra_with_k_active_bonds_k3": 78
+      },
+      "3": {
+        "rests_remaining": 12,
+        "layers_2person_per_bond": 24,
+        "layers_3person_per_bond": 48,
+        "extra_from_3rd_per_bond": 24,
+        "extra_with_k_active_bonds_k3": 72
+      },
+      "4": {
+        "rests_remaining": 11,
+        "layers_2person_per_bond": 22,
+        "layers_3person_per_bond": 44,
+        "extra_from_3rd_per_bond": 22,
+        "extra_with_k_active_bonds_k3": 66
+      },
+      "5": {
+        "rests_remaining": 10,
+        "layers_2person_per_bond": 20,
+        "layers_3person_per_bond": 40,
+        "extra_from_3rd_per_bond": 20,
+        "extra_with_k_active_bonds_k3": 60
+      },
+      "6": {
+        "rests_remaining": 9,
+        "layers_2person_per_bond": 18,
+        "layers_3person_per_bond": 36,
+        "extra_from_3rd_per_bond": 18,
+        "extra_with_k_active_bonds_k3": 54
+      },
+      "7": {
+        "rests_remaining": 8,
+        "layers_2person_per_bond": 16,
+        "layers_3person_per_bond": 32,
+        "extra_from_3rd_per_bond": 16,
+        "extra_with_k_active_bonds_k3": 48
+      },
+      "8": {
+        "rests_remaining": 7,
+        "layers_2person_per_bond": 14,
+        "layers_3person_per_bond": 28,
+        "extra_from_3rd_per_bond": 14,
+        "extra_with_k_active_bonds_k3": 42
+      },
+      "9": {
+        "rests_remaining": 6,
+        "layers_2person_per_bond": 12,
+        "layers_3person_per_bond": 24,
+        "extra_from_3rd_per_bond": 12,
+        "extra_with_k_active_bonds_k3": 36
+      },
+      "10": {
+        "rests_remaining": 5,
+        "layers_2person_per_bond": 10,
+        "layers_3person_per_bond": 20,
+        "extra_from_3rd_per_bond": 10,
+        "extra_with_k_active_bonds_k3": 30
+      },
+      "11": {
+        "rests_remaining": 4,
+        "layers_2person_per_bond": 8,
+        "layers_3person_per_bond": 16,
+        "extra_from_3rd_per_bond": 8,
+        "extra_with_k_active_bonds_k3": 24
+      },
+      "12": {
+        "rests_remaining": 3,
+        "layers_2person_per_bond": 6,
+        "layers_3person_per_bond": 12,
+        "extra_from_3rd_per_bond": 6,
+        "extra_with_k_active_bonds_k3": 18
+      },
+      "13": {
+        "rests_remaining": 2,
+        "layers_2person_per_bond": 4,
+        "layers_3person_per_bond": 8,
+        "extra_from_3rd_per_bond": 4,
+        "extra_with_k_active_bonds_k3": 12
+      },
+      "14": {
+        "rests_remaining": 1,
+        "layers_2person_per_bond": 2,
+        "layers_3person_per_bond": 4,
+        "extra_from_3rd_per_bond": 2,
+        "extra_with_k_active_bonds_k3": 6
+      }
+    }
+  },
+  "Q24": {
+    "formula": "技能结束时以 p=(0.20+0.0035L) 概率回复12技力；达到40层后所有干员技能结束“等概率”额外回复15技力（本报告按50%概率建模，标注为假设）。循环时间比≈max(0, C-p*12-extra)/C，C为技能消耗。",
+    "table": {
+      "L0": {
+        "p_refund": 0.2,
+        "extra15_prob_model": 0.0,
+        "cycle_ratio_skill_cost_20": 0.8800000000000001,
+        "cycle_ratio_skill_cost_30": 0.92,
+        "cycle_ratio_skill_cost_40": 0.9400000000000001,
+        "cycle_ratio_skill_cost_60": 0.9600000000000001
+      },
+      "L20": {
+        "p_refund": 0.27,
+        "extra15_prob_model": 0.0,
+        "cycle_ratio_skill_cost_20": 0.8379999999999999,
+        "cycle_ratio_skill_cost_30": 0.8919999999999999,
+        "cycle_ratio_skill_cost_40": 0.9189999999999999,
+        "cycle_ratio_skill_cost_60": 0.946
+      },
+      "L40": {
+        "p_refund": 0.34,
+        "extra15_prob_model": 0.5,
+        "cycle_ratio_skill_cost_20": 0.421,
+        "cycle_ratio_skill_cost_30": 0.6140000000000001,
+        "cycle_ratio_skill_cost_40": 0.7105,
+        "cycle_ratio_skill_cost_60": 0.807
+      },
+      "L60": {
+        "p_refund": 0.41000000000000003,
+        "extra15_prob_model": 0.5,
+        "cycle_ratio_skill_cost_20": 0.379,
+        "cycle_ratio_skill_cost_30": 0.586,
+        "cycle_ratio_skill_cost_40": 0.6895,
+        "cycle_ratio_skill_cost_60": 0.7929999999999999
+      },
+      "L80": {
+        "p_refund": 0.48000000000000004,
+        "extra15_prob_model": 0.5,
+        "cycle_ratio_skill_cost_20": 0.3369999999999999,
+        "cycle_ratio_skill_cost_30": 0.5579999999999999,
+        "cycle_ratio_skill_cost_40": 0.6685,
+        "cycle_ratio_skill_cost_60": 0.7789999999999999
+      },
+      "L100": {
+        "p_refund": 0.55,
+        "extra15_prob_model": 0.5,
+        "cycle_ratio_skill_cost_20": 0.29499999999999993,
+        "cycle_ratio_skill_cost_30": 0.5299999999999999,
+        "cycle_ratio_skill_cost_40": 0.6475,
+        "cycle_ratio_skill_cost_60": 0.765
+      }
+    }
+  },
+  "Q25": {
+    "gold_per_10_layers": 2,
+    "gold_per_layer": 0.2,
+    "breakpoints": {
+      "20": {
+        "gold_generated": 4,
+        "discount_per_vision_op": 0,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 4
+      },
+      "40": {
+        "gold_generated": 8,
+        "discount_per_vision_op": 0,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 8
+      },
+      "60": {
+        "gold_generated": 12,
+        "discount_per_vision_op": 0,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 12
+      },
+      "80": {
+        "gold_generated": 16,
+        "discount_per_vision_op": 1,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 16
+      },
+      "100": {
+        "gold_generated": 20,
+        "discount_per_vision_op": 1,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 20
+      },
+      "120": {
+        "gold_generated": 24,
+        "discount_per_vision_op": 1,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 24
+      },
+      "150": {
+        "gold_generated": 30,
+        "discount_per_vision_op": 2,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 30
+      },
+      "200": {
+        "gold_generated": 40,
+        "discount_per_vision_op": 2,
+        "net_value_of_1_extra_vision_purchase_at_this_layer": 40
+      }
+    },
+    "reach80_at_R4": {
+      "max_saving_if_buy_all_vision_ops_after": 10,
+      "note": "每回合买1名远见干员时的最大折扣节省；若买更多则翻倍。"
+    },
+    "reach80_at_R6": {
+      "max_saving_if_buy_all_vision_ops_after": 8,
+      "note": "每回合买1名远见干员时的最大折扣节省；若买更多则翻倍。"
+    },
+    "reach80_at_R8": {
+      "max_saving_if_buy_all_vision_ops_after": 6,
+      "note": "每回合买1名远见干员时的最大折扣节省；若买更多则翻倍。"
+    },
+    "reach80_at_R10": {
+      "max_saving_if_buy_all_vision_ops_after": 4,
+      "note": "每回合买1名远见干员时的最大折扣节省；若买更多则翻倍。"
+    },
+    "reach80_at_R12": {
+      "max_saving_if_buy_all_vision_ops_after": 2,
+      "note": "每回合买1名远见干员时的最大折扣节省；若买更多则翻倍。"
+    }
+  },
+  "Q26": {
+    "formula": "恢复速度倍率 A(L)=1+0.80+0.015L = 1.80+0.015L; 元素损伤每击=20%攻击力。",
+    "L0": {
+      "recovery_speed_mult": 1.8,
+      "cooldown10s_after": 5.555555555555555,
+      "cooldown15s_after": 8.333333333333334,
+      "bursts_per_120s_if_cooldown_limits_10s": 21.6,
+      "bursts_per_120s_if_cooldown_limits_15s": 14.399999999999999
+    },
+    "L50": {
+      "recovery_speed_mult": 2.55,
+      "cooldown10s_after": 3.9215686274509807,
+      "cooldown15s_after": 5.882352941176471,
+      "bursts_per_120s_if_cooldown_limits_10s": 30.599999999999998,
+      "bursts_per_120s_if_cooldown_limits_15s": 20.4
+    },
+    "L100": {
+      "recovery_speed_mult": 3.3,
+      "cooldown10s_after": 3.0303030303030303,
+      "cooldown15s_after": 4.545454545454546,
+      "bursts_per_120s_if_cooldown_limits_10s": 39.6,
+      "bursts_per_120s_if_cooldown_limits_15s": 26.4
+    },
+    "L150": {
+      "recovery_speed_mult": 4.05,
+      "cooldown10s_after": 2.469135802469136,
+      "cooldown15s_after": 3.7037037037037037,
+      "bursts_per_120s_if_cooldown_limits_10s": 48.599999999999994,
+      "bursts_per_120s_if_cooldown_limits_15s": 32.4
+    },
+    "L200": {
+      "recovery_speed_mult": 4.8,
+      "cooldown10s_after": 2.0833333333333335,
+      "cooldown15s_after": 3.125,
+      "bursts_per_120s_if_cooldown_limits_10s": 57.599999999999994,
+      "bursts_per_120s_if_cooldown_limits_15s": 38.4
+    },
+    "hits_to_1000_gauge_atk1000": 5.0,
+    "hits_to_1000_gauge_atk1500": 3.3333333333333335,
+    "hits_to_1000_gauge_atk2000": 2.5
+  },
+  "Q27": {
+    "L0": {
+      "out_of_skill_dps_per_enemy": 1000.0,
+      "during_skill_dps_per_enemy": 2200.0,
+      "during_skill_dps_5_enemies": 11000.0,
+      "slow_single": 0.2,
+      "slow_during_skill_double": 0.4
+    },
+    "L50": {
+      "out_of_skill_dps_per_enemy": 1250.0,
+      "during_skill_dps_per_enemy": 2850.0,
+      "during_skill_dps_5_enemies": 14250.0,
+      "slow_single": 0.2125,
+      "slow_during_skill_double": 0.425
+    },
+    "L100": {
+      "out_of_skill_dps_per_enemy": 1500.0,
+      "during_skill_dps_per_enemy": 3500.0,
+      "during_skill_dps_5_enemies": 17500.0,
+      "slow_single": 0.225,
+      "slow_during_skill_double": 0.45
+    },
+    "L150": {
+      "out_of_skill_dps_per_enemy": 1750.0,
+      "during_skill_dps_per_enemy": 4150.0,
+      "during_skill_dps_5_enemies": 20750.0,
+      "slow_single": 0.2375,
+      "slow_during_skill_double": 0.475
+    },
+    "L200": {
+      "out_of_skill_dps_per_enemy": 2000.0,
+      "during_skill_dps_per_enemy": 4800.0,
+      "during_skill_dps_5_enemies": 24000.0,
+      "slow_single": 0.25,
+      "slow_during_skill_double": 0.5
+    }
+  },
+  "Q28": {
+    "base_atk": 920,
+    "base_hp": 21000,
+    "note": "基础值取自耶拉策略页雪山巨人；通用6谢拉格召唤物基础值可能不同，缩放公式按 ATK*(1+L/100), HP*(1+2L/100)。",
+    "L0": {
+      "atk": 920.0,
+      "hp": 21000.0,
+      "ice_count": 0,
+      "ice_chill_proc_normal_pct": 12,
+      "ice_chill_proc_advanced_pct": 20,
+      "expected_chill_procs_per_100_hits_with_n_ices": [
+        0
+      ]
+    },
+    "L50": {
+      "atk": 1380.0,
+      "hp": 42000.0,
+      "ice_count": 0,
+      "ice_chill_proc_normal_pct": 12,
+      "ice_chill_proc_advanced_pct": 20,
+      "expected_chill_procs_per_100_hits_with_n_ices": [
+        0
+      ]
+    },
+    "L100": {
+      "atk": 1840.0,
+      "hp": 63000.0,
+      "ice_count": 1,
+      "ice_chill_proc_normal_pct": 12,
+      "ice_chill_proc_advanced_pct": 20,
+      "expected_chill_procs_per_100_hits_with_n_ices": [
+        12.0
+      ]
+    },
+    "L150": {
+      "atk": 2300.0,
+      "hp": 84000.0,
+      "ice_count": 1,
+      "ice_chill_proc_normal_pct": 12,
+      "ice_chill_proc_advanced_pct": 20,
+      "expected_chill_procs_per_100_hits_with_n_ices": [
+        12.0
+      ]
+    },
+    "L200": {
+      "atk": 2760.0,
+      "hp": 105000.0,
+      "ice_count": 2,
+      "ice_chill_proc_normal_pct": 12,
+      "ice_chill_proc_advanced_pct": 20,
+      "expected_chill_procs_per_100_hits_with_n_ices": [
+        24.0
+      ]
+    },
+    "L300": {
+      "atk": 3680.0,
+      "hp": 147000.0,
+      "ice_count": 3,
+      "ice_chill_proc_normal_pct": 12,
+      "ice_chill_proc_advanced_pct": 20,
+      "expected_chill_procs_per_100_hits_with_n_ices": [
+        36.0
+      ]
+    }
+  },
+  "Q29": {
+    "unlock_round": 4,
+    "cooldown": 3,
+    "max_uses_by_R14": 4,
+    "use_rounds_if_immediate": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "total_layers_per_bond": 36,
+    "note": "若目标干员有2个已激活盟约，则两个盟约各+9层；主盟约最多获得36层（4次）。",
+    "main_bond_gain_at_start_L100": {
+      "炎": {
+        "M100": 2.13,
+        "M136": 2.4539999999999997,
+        "relative_gain": 0.15211267605633802
+      },
+      "谢拉格(对寒冷/冻结)": {
+        "M100": 2.35,
+        "M136": 2.71,
+        "relative_gain": 0.15319148936170213
+      },
+      "维多利亚(携带装备)": {
+        "M100": 2.05,
+        "M136": 2.338,
+        "relative_gain": 0.14048780487804882
+      },
+      "莱塔尼亚": {
+        "M100": 2.3,
+        "M136": 2.6599999999999997,
+        "relative_gain": 0.1565217391304348
+      },
+      "卡西米尔(叠满部署增攻)": {
+        "M100": 2.5,
+        "M136": 2.86,
+        "relative_gain": 0.144
+      },
+      "乌萨斯(攻击力)": {
+        "M100": 2.1,
+        "M136": 2.37,
+        "relative_gain": 0.1285714285714286
+      },
+      "阿戈尔(生命值)": {
+        "M100": 2.35,
+        "M136": 2.71,
+        "relative_gain": 0.15319148936170213
+      },
+      "叙拉古(攻速窗口, 相对100攻速)": {
+        "M100": 2.05,
+        "M136": 2.338,
+        "relative_gain": 0.14048780487804882
+      }
+    }
+  },
+  "Q30": {
+    "rule": "线性目标 sum w_i(a_i+b_i L_i), sum L_i=N -> 全部投给 w_i*b_i 最大的盟约（若有阈值奖励如谢拉格100层不融冰/远见80、150层先补到阈值）。",
+    "marginal_coeff_b": {
+      "炎": 0.009,
+      "谢拉格": 0.01,
+      "莱塔尼亚": 0.01,
+      "卡西米尔": 0.01,
+      "乌萨斯": 0.0075,
+      "维多利亚": 0.008,
+      "阿戈尔": 0.01,
+      "叙拉古": 0.008,
+      "伊比利亚": 0.012
+    },
+    "worked_example_marginal": {
+      "谢拉格_伤害占比50%": 0.005,
+      "炎_伤害占比25%": 0.00225,
+      "莱塔尼亚_伤害占比25%": 0.0025
+    },
+    "worked_example_optimum": "谢拉格_伤害占比50%",
+    "equal_share_example": {
+      "marginals": {
+        "谢拉格": 0.003333333333333333,
+        "炎": 0.0029999999999999996,
+        "莱塔尼亚": 0.003333333333333333
+      },
+      "optimum": [
+        "谢拉格",
+        "莱塔尼亚"
+      ]
+    }
+  },
+  "Q31": {
+    "炎": {
+      "gain_L50": 0.08035714285714285,
+      "gain_L100": 0.06338028169014084,
+      "gain_L150": 0.052325581395348826
+    },
+    "谢拉格(对寒冷/冻结)": {
+      "gain_L50": 0.08108108108108107,
+      "gain_L100": 0.06382978723404255,
+      "gain_L150": 0.05263157894736842
+    },
+    "维多利亚(携带装备)": {
+      "gain_L50": 0.07272727272727272,
+      "gain_L100": 0.05853658536585366,
+      "gain_L150": 0.04897959183673469
+    },
+    "莱塔尼亚": {
+      "gain_L50": 0.08333333333333333,
+      "gain_L100": 0.06521739130434782,
+      "gain_L150": 0.053571428571428575
+    },
+    "卡西米尔(叠满部署增攻)": {
+      "gain_L50": 0.075,
+      "gain_L100": 0.06,
+      "gain_L150": 0.049999999999999996
+    },
+    "乌萨斯(攻击力)": {
+      "gain_L50": 0.06521739130434781,
+      "gain_L100": 0.05357142857142856,
+      "gain_L150": 0.04545454545454545
+    },
+    "阿戈尔(生命值)": {
+      "gain_L50": 0.08108108108108107,
+      "gain_L100": 0.06382978723404255,
+      "gain_L150": 0.05263157894736842
+    },
+    "叙拉古(攻速窗口, 相对100攻速)": {
+      "gain_L50": 0.07272727272727272,
+      "gain_L100": 0.05853658536585366,
+      "gain_L150": 0.04897959183673469
+    }
+  }
+}

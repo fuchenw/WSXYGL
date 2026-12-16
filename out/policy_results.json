@@ -1,0 +1,611 @@
+{
+ "refresh_budget_table": {
+  "T5_L5": {
+   "target_tier": 5,
+   "shop_level": 5,
+   "price": 4,
+   "p_refresh": 0.023309014177625986,
+   "rows": [
+    {
+     "budget": 4,
+     "refresh_gold_available": 0,
+     "hit_prob": 0.0,
+     "expected_refreshes_until_hit_or_k": 0.0,
+     "expected_gold_spent": 0.0,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 5,
+     "refresh_gold_available": 1,
+     "hit_prob": 0.023309014177625986,
+     "expected_refreshes_until_hit_or_k": 1.0,
+     "expected_gold_spent": 1.093236056710504,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 6,
+     "refresh_gold_available": 2,
+     "hit_prob": 0.04607471821331921,
+     "expected_refreshes_until_hit_or_k": 1.9766909858223742,
+     "expected_gold_spent": 2.1609898586756513,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 7,
+     "refresh_gold_available": 3,
+     "hit_prob": 0.06830977613088085,
+     "expected_refreshes_until_hit_or_k": 2.9306162676090564,
+     "expected_gold_spent": 3.2038553721325798,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 8,
+     "refresh_gold_available": 4,
+     "hit_prob": 0.0900265567682016,
+     "expected_refreshes_until_hit_or_k": 3.862306491478172,
+     "expected_gold_spent": 4.222412718550979,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 9,
+     "refresh_gold_available": 5,
+     "hit_prob": 0.11123714065775481,
+     "expected_refreshes_until_hit_or_k": 4.7722799347099745,
+     "expected_gold_spent": 5.217228497340994,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 10,
+     "refresh_gold_available": 6,
+     "hit_prob": 0.13195332674671056,
+     "expected_refreshes_until_hit_or_k": 5.661042794052218,
+     "expected_gold_spent": 6.18885610103906,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 11,
+     "refresh_gold_available": 7,
+     "hit_prob": 0.1521866389604125,
+     "expected_refreshes_until_hit_or_k": 6.529089467305505,
+     "expected_gold_spent": 7.137836023147155,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 12,
+     "refresh_gold_available": 8,
+     "hit_prob": 0.17194833261286502,
+     "expected_refreshes_until_hit_or_k": 7.376902828345093,
+     "expected_gold_spent": 8.064696158796554,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 13,
+     "refresh_gold_available": 9,
+     "hit_prob": 0.1912494006677986,
+     "expected_refreshes_until_hit_or_k": 8.20495449573223,
+     "expected_gold_spent": 8.969952098403423,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 14,
+     "refresh_gold_available": 10,
+     "hit_prob": 0.21010057985379638,
+     "expected_refreshes_until_hit_or_k": 9.013705095064429,
+     "expected_gold_spent": 9.854107414479614,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 15,
+     "refresh_gold_available": 11,
+     "hit_prob": 0.22851235663688285,
+     "expected_refreshes_until_hit_or_k": 9.803604515210637,
+     "expected_gold_spent": 10.717653941758169,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 16,
+     "refresh_gold_available": 12,
+     "hit_prob": 0.246494973053897,
+     "expected_refreshes_until_hit_or_k": 10.575092158573753,
+     "expected_gold_spent": 11.561072050789342,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 17,
+     "refresh_gold_available": 13,
+     "hit_prob": 0.2640584324098961,
+     "expected_refreshes_until_hit_or_k": 11.328597185519854,
+     "expected_gold_spent": 12.384830915159439,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 18,
+     "refresh_gold_available": 14,
+     "hit_prob": 0.28121250484275817,
+     "expected_refreshes_until_hit_or_k": 12.064538753109959,
+     "expected_gold_spent": 13.189388772480992,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 19,
+     "refresh_gold_available": 15,
+     "hit_prob": 0.2979667327580786,
+     "expected_refreshes_until_hit_or_k": 12.783326248267201,
+     "expected_gold_spent": 13.975193179299517,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 20,
+     "refresh_gold_available": 16,
+     "hit_prob": 0.31433043613738565,
+     "expected_refreshes_until_hit_or_k": 13.485359515509122,
+     "expected_gold_spent": 14.742681260058665,
+     "expected_leftover_if_no_hit": 4
+    }
+   ]
+  },
+  "T6_L6": {
+   "target_tier": 6,
+   "shop_level": 6,
+   "price": 4,
+   "p_refresh": 0.013811950922587024,
+   "rows": [
+    {
+     "budget": 4,
+     "refresh_gold_available": 0,
+     "hit_prob": 0.0,
+     "expected_refreshes_until_hit_or_k": 0.0,
+     "expected_gold_spent": 0.0,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 5,
+     "refresh_gold_available": 1,
+     "hit_prob": 0.013811950922587024,
+     "expected_refreshes_until_hit_or_k": 1.0,
+     "expected_gold_spent": 1.055247803690348,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 6,
+     "refresh_gold_available": 2,
+     "hit_prob": 0.027433131856886117,
+     "expected_refreshes_until_hit_or_k": 1.9861880490774146,
+     "expected_gold_spent": 2.095920576504959,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 7,
+     "refresh_gold_available": 3,
+     "hit_prob": 0.040866177708613005,
+     "expected_refreshes_until_hit_or_k": 2.958754917220531,
+     "expected_gold_spent": 3.122219628054983,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 8,
+     "refresh_gold_available": 4,
+     "hit_prob": 0.05411368699029484,
+     "expected_refreshes_until_hit_or_k": 3.91788873951191,
+     "expected_gold_spent": 4.134343487473089,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 9,
+     "refresh_gold_available": 5,
+     "hit_prob": 0.06717822232393178,
+     "expected_refreshes_until_hit_or_k": 4.863775052521623,
+     "expected_gold_spent": 5.132487941817351,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 10,
+     "refresh_gold_available": 6,
+     "hit_prob": 0.08006231093671401,
+     "expected_refreshes_until_hit_or_k": 5.79659683019769,
+     "expected_gold_spent": 6.116846073944546,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 11,
+     "refresh_gold_available": 7,
+     "hit_prob": 0.09276844514989424,
+     "expected_refreshes_until_hit_or_k": 6.716534519260977,
+     "expected_gold_spent": 7.087608299860554,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 12,
+     "refresh_gold_available": 8,
+     "hit_prob": 0.10529908286090617,
+     "expected_refreshes_until_hit_or_k": 7.623766074111079,
+     "expected_gold_spent": 8.044962405554703,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 13,
+     "refresh_gold_available": 9,
+     "hit_prob": 0.11765664801882492,
+     "expected_refreshes_until_hit_or_k": 8.518466991250172,
+     "expected_gold_spent": 8.989093583325472,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 14,
+     "refresh_gold_available": 10,
+     "hit_prob": 0.12984353109325986,
+     "expected_refreshes_until_hit_or_k": 9.400810343231347,
+     "expected_gold_spent": 9.920184467604386,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 15,
+     "refresh_gold_available": 11,
+     "hit_prob": 0.14186208953677137,
+     "expected_refreshes_until_hit_or_k": 10.270966812138088,
+     "expected_gold_spent": 10.838415170285174,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 16,
+     "refresh_gold_available": 12,
+     "hit_prob": 0.15371464824090086,
+     "expected_refreshes_until_hit_or_k": 11.129104722601317,
+     "expected_gold_spent": 11.74396331556492,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 17,
+     "refresh_gold_available": 13,
+     "hit_prob": 0.16540349998590187,
+     "expected_refreshes_until_hit_or_k": 11.97539007436042,
+     "expected_gold_spent": 12.637004074304027,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 18,
+     "refresh_gold_available": 14,
+     "hit_prob": 0.17693090588425942,
+     "expected_refreshes_until_hit_or_k": 12.809986574374511,
+     "expected_gold_spent": 13.517710197911548,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 19,
+     "refresh_gold_available": 15,
+     "hit_prob": 0.18829909581808424,
+     "expected_refreshes_until_hit_or_k": 13.633055668490256,
+     "expected_gold_spent": 14.386252051762593,
+     "expected_leftover_if_no_hit": 4
+    },
+    {
+     "budget": 20,
+     "refresh_gold_available": 16,
+     "hit_prob": 0.1995102688704644,
+     "expected_refreshes_until_hit_or_k": 14.444756572672174,
+     "expected_gold_spent": 15.242797648154031,
+     "expected_leftover_if_no_hit": 4
+    }
+   ]
+  },
+  "T4_L4": {
+   "target_tier": 4,
+   "shop_level": 4,
+   "price": 3,
+   "p_refresh": 0.05248160406268354,
+   "rows": [
+    {
+     "budget": 3,
+     "refresh_gold_available": 0,
+     "hit_prob": 0.0,
+     "expected_refreshes_until_hit_or_k": 0.0,
+     "expected_gold_spent": 0.0,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 4,
+     "refresh_gold_available": 1,
+     "hit_prob": 0.05248160406268354,
+     "expected_refreshes_until_hit_or_k": 1.0,
+     "expected_gold_spent": 1.1574448121880505,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 5,
+     "refresh_gold_available": 2,
+     "hit_prob": 0.10220888936037476,
+     "expected_refreshes_until_hit_or_k": 1.9475183959373157,
+     "expected_gold_spent": 2.2541450640184397,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 6,
+     "refresh_gold_available": 3,
+     "hit_prob": 0.14932640695996047,
+     "expected_refreshes_until_hit_or_k": 2.8453095065769407,
+     "expected_gold_spent": 3.2932887274568223,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 7,
+     "refresh_gold_available": 4,
+     "hit_prob": 0.19397112165646824,
+     "expected_refreshes_until_hit_or_k": 3.695983099616981,
+     "expected_gold_spent": 4.2778964645863855,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 8,
+     "refresh_gold_available": 5,
+     "hit_prob": 0.23627281011278245,
+     "expected_refreshes_until_hit_or_k": 4.502011977960514,
+     "expected_gold_spent": 5.210830408298861,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 9,
+     "refresh_gold_available": 6,
+     "hit_prob": 0.27635443810434934,
+     "expected_refreshes_until_hit_or_k": 5.265739167847731,
+     "expected_gold_spent": 6.094802482160779,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 10,
+     "refresh_gold_available": 7,
+     "hit_prob": 0.314332517965475,
+     "expected_refreshes_until_hit_or_k": 5.9893847297433815,
+     "expected_gold_spent": 6.932382283639806,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 11,
+     "refresh_gold_available": 8,
+     "hit_prob": 0.3503174472762681,
+     "expected_refreshes_until_hit_or_k": 6.675052211777906,
+     "expected_gold_spent": 7.72600455360671,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 12,
+     "refresh_gold_available": 9,
+     "hit_prob": 0.3844138297747486,
+     "expected_refreshes_until_hit_or_k": 7.324734764501639,
+     "expected_gold_spent": 8.477976253825885,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 13,
+     "refresh_gold_available": 10,
+     "hit_prob": 0.41672077942697394,
+     "expected_refreshes_until_hit_or_k": 7.94032093472689,
+     "expected_gold_spent": 9.190483273007812,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 14,
+     "refresh_gold_available": 11,
+     "hit_prob": 0.44733220853907807,
+     "expected_refreshes_until_hit_or_k": 8.523600155299915,
+     "expected_gold_spent": 9.86559678091715,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 15,
+     "refresh_gold_available": 12,
+     "hit_prob": 0.4763371007487279,
+     "expected_refreshes_until_hit_or_k": 9.076267946760836,
+     "expected_gold_spent": 10.505279249007021,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 16,
+     "refresh_gold_available": 13,
+     "hit_prob": 0.5038197696895501,
+     "expected_refreshes_until_hit_or_k": 9.599930846012109,
+     "expected_gold_spent": 11.111390155080759,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 17,
+     "refresh_gold_available": 14,
+     "hit_prob": 0.5298601040804343,
+     "expected_refreshes_until_hit_or_k": 10.096111076322558,
+     "expected_gold_spent": 11.68569138856386,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 18,
+     "refresh_gold_available": 15,
+     "hit_prob": 0.5545337999521562,
+     "expected_refreshes_until_hit_or_k": 10.566250972242125,
+     "expected_gold_spent": 12.229852372098595,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 19,
+     "refresh_gold_available": 16,
+     "hit_prob": 0.5779125806863754,
+     "expected_refreshes_until_hit_or_k": 11.01171717228997,
+     "expected_gold_spent": 12.745454914349096,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 20,
+     "refresh_gold_available": 17,
+     "hit_prob": 0.6000644055066329,
+     "expected_refreshes_until_hit_or_k": 11.433804591603593,
+     "expected_gold_spent": 13.233997808123492,
+     "expected_leftover_if_no_hit": 3
+    }
+   ]
+  },
+  "T3_L3": {
+   "target_tier": 3,
+   "shop_level": 3,
+   "price": 3,
+   "p_refresh": 0.06618352977651376,
+   "rows": [
+    {
+     "budget": 3,
+     "refresh_gold_available": 0,
+     "hit_prob": 0.0,
+     "expected_refreshes_until_hit_or_k": 0.0,
+     "expected_gold_spent": 0.0,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 4,
+     "refresh_gold_available": 1,
+     "hit_prob": 0.06618352977651376,
+     "expected_refreshes_until_hit_or_k": 1.0,
+     "expected_gold_spent": 1.1985505893295412,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 5,
+     "refresh_gold_available": 2,
+     "hit_prob": 0.1279867999393488,
+     "expected_refreshes_until_hit_or_k": 1.9338164702234857,
+     "expected_gold_spent": 2.317776870041532,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 6,
+     "refresh_gold_available": 3,
+     "hit_prob": 0.185699711531076,
+     "expected_refreshes_until_hit_or_k": 2.8058296702841377,
+     "expected_gold_spent": 3.362928804877366,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 7,
+     "refresh_gold_available": 4,
+     "hit_prob": 0.23959297891998277,
+     "expected_refreshes_until_hit_or_k": 3.6201299587530613,
+     "expected_gold_spent": 4.3389088955130095,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 8,
+     "refresh_gold_available": 5,
+     "hit_prob": 0.28991939964190216,
+     "expected_refreshes_until_hit_or_k": 4.380536979833078,
+     "expected_gold_spent": 5.250295178758784,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 9,
+     "refresh_gold_available": 6,
+     "hit_prob": 0.3369150401994272,
+     "expected_refreshes_until_hit_or_k": 5.090617580191177,
+     "expected_gold_spent": 6.101362700789458,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 10,
+     "refresh_gold_available": 7,
+     "hit_prob": 0.38080034338074675,
+     "expected_refreshes_until_hit_or_k": 5.753702539991749,
+     "expected_gold_spent": 6.896103570133989,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 11,
+     "refresh_gold_available": 8,
+     "hit_prob": 0.4217811622922142,
+     "expected_refreshes_until_hit_or_k": 6.372902196611002,
+     "expected_gold_spent": 7.638245683487645,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 12,
+     "refresh_gold_available": 9,
+     "hit_prob": 0.4600497259549886,
+     "expected_refreshes_until_hit_or_k": 6.9511210343187875,
+     "expected_gold_spent": 8.331270212183753,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 13,
+     "refresh_gold_available": 10,
+     "hit_prob": 0.49578554099508343,
+     "expected_refreshes_until_hit_or_k": 7.491071308363799,
+     "expected_gold_spent": 8.97842793134905,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 14,
+     "refresh_gold_available": 11,
+     "hit_prob": 0.5291562336563841,
+     "expected_refreshes_until_hit_or_k": 7.995285767368716,
+     "expected_gold_spent": 9.582754468337868,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 15,
+     "refresh_gold_available": 12,
+     "hit_prob": 0.5603183360862727,
+     "expected_refreshes_until_hit_or_k": 8.466129533712332,
+     "expected_gold_spent": 10.14708454197115,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 16,
+     "refresh_gold_available": 13,
+     "hit_prob": 0.589418020582094,
+     "expected_refreshes_until_hit_or_k": 8.90581119762606,
+     "expected_gold_spent": 10.674065259372341,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 17,
+     "refresh_gold_available": 14,
+     "hit_prob": 0.6165917852425989,
+     "expected_refreshes_until_hit_or_k": 9.316393177043965,
+     "expected_gold_spent": 11.166168532771762,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 18,
+     "refresh_gold_available": 15,
+     "hit_prob": 0.6419670942405553,
+     "expected_refreshes_until_hit_or_k": 9.699801391801365,
+     "expected_gold_spent": 11.625702674523032,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 19,
+     "refresh_gold_available": 16,
+     "hit_prob": 0.6656629757198573,
+     "expected_refreshes_until_hit_or_k": 10.057834297560811,
+     "expected_gold_spent": 12.054823224720383,
+     "expected_leftover_if_no_hit": 3
+    },
+    {
+     "budget": 20,
+     "refresh_gold_available": 17,
+     "hit_prob": 0.6877905801216931,
+     "expected_refreshes_until_hit_or_k": 10.392171321840953,
+     "expected_gold_spent": 12.455543062206033,
+     "expected_leftover_if_no_hit": 3
+    }
+   ]
+  }
+ },
+ "upgrade_delay_rule": {
+  "theorem": "每推迟一回合升本，升级价格恰好下降1资金（最低0）；因此只有当“本回合用这1金提升的战力/胜率”大于“提前一回合享有更高本商店的期望收益”时，推迟才更优。",
+  "cost_of_one_round_delay": 1,
+  "examples_from_DP": {
+   "L5_by_R9_cost": 31,
+   "L5_by_R10_cost": 29,
+   "L5_by_R11_cost": 28,
+   "L5_by_R12_cost": 27,
+   "L6_by_R12_cost": 42,
+   "L6_by_R13_cost": 40,
+   "L6_by_R14_cost": 39
+  },
+  "note": "从Q13 DP：L5截止R9最省31，拖到R12最省27（省4金但晚3回合）；L6截止R12最省42，拖到R14最省39。"
+ },
+ "sell_to_buy_rule": "卖出任何干员仅得1金（购入价2/3/3/3/4/4），为凑钱卖非核心卡的净成本 = 目标价 - 现有金 + 卖出张数（资金） + 被卖卡的战力机会成本；只有目标卡的边际胜率 > 全部机会成本时才值得卖。"
+}

@@ -1,0 +1,2026 @@
+{
+ "Q30": {
+  "model": "每回合10个“威胁单位”，每个以概率p漏过；单回合漏怪~Binomial(10,p)，13回合总漏怪S~Binomial(130,p)（同分布假设）。生命值降到0即阵亡。",
+  "by_hp": {
+   "18": {
+    "p0.02": {
+     "alive_to_boss": 0.9999999998415258,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999104452708301,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": 11.501067658507967
+    },
+    "p0.08": {
+     "alive_to_boss": 0.984170994301918,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9020591693931981,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": 5.689182967685903
+    },
+    "p0.12": {
+     "alive_to_boss": 0.7046454138240008,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.3195813049180565,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": 3.0036631240846483
+    },
+    "p0.18": {
+     "alive_to_boss": 0.0852332848533916,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.02680433804904276,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "20": {
+    "p0.02": {
+     "alive_to_boss": 0.9999999999978724,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999922448932089,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9964304147727258,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9655695728859296,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.12": {
+     "alive_to_boss": 0.853379415697821,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.5115094759883047,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.18": {
+     "alive_to_boss": 0.18792541043445798,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.07324048871097094,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "22": {
+    "p0.02": {
+     "alive_to_boss": 0.9999999999999772,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999994624872226,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": 15.500008500883963
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9993486469144706,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.990090467841741,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": 9.099313761785796
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9393704074732421,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.695945786110748,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": 4.581354111618552
+    },
+    "p0.18": {
+     "alive_to_boss": 0.33964023735472254,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.161889076331003,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "24": {
+    "p0.02": {
+     "alive_to_boss": 0.9999999999999998,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999999697495778,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": 17.500000537791195
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9999027540844031,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9976476402405924,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": 11.027789397403405
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9790778286766644,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.8375933346590233,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": 5.729956792281891
+    },
+    "p0.18": {
+     "alive_to_boss": 0.5188560629383935,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.2972361187248776,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "25": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999999933369099,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": 18.500000125012864
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9999650365710847,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9989311599972227,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": 12.013619866878834
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9885012739003791,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.8880935116753913,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": 6.404130932164424
+    },
+    "p0.18": {
+     "alive_to_boss": 0.6078796383252838,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.37869811986569085,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "26": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999999986006093,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9999879998531308,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9995358404159018,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9939497385933632,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.9258795264782262,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.18": {
+     "alive_to_boss": 0.6907367026365938,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.4650478410749529,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "27": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999999997194118,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9999960638819431,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9998071713730015,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9969502042896744,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.952808473679342,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.18": {
+     "alive_to_boss": 0.7641887906048757,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.552227848065068,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "28": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999999999462256,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": 21.500000001168086
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9999987648771007,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9999232965562869,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": 15.001196181139056
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9985262064735954,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.9711131175284662,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": 8.791219161150586
+    },
+    "p0.18": {
+     "alive_to_boss": 0.8262946210821216,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.6361789659074064,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "29": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999999999901388,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9999996288600238,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9999707604208837,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9993167660106597,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.9829957539767423,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.18": {
+     "alive_to_boss": 0.8764445382009434,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.7133840117802708,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "30": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 0.9999999999982679,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.08": {
+     "alive_to_boss": 0.999999893106675,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9999893095173928,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.12": {
+     "alive_to_boss": 0.999695937199283,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.9903711834963619,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.18": {
+     "alive_to_boss": 0.9151641546139608,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.7812712072891685,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "40": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": 33.49999999999999
+    },
+    "p0.08": {
+     "alive_to_boss": 0.9999999999999518,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9999999999464375,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": 27.000000001462983
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9999999887874451,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.9999957752915488,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": 20.500089114161767
+    },
+    "p0.18": {
+     "alive_to_boss": 0.9997145012709179,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.9976345674376815,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   },
+   "45": {
+    "p0.02": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 2.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.05": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 6.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.08": {
+     "alive_to_boss": 1.0,
+     "expected_unconditional_loss": 10.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.1": {
+     "alive_to_boss": 0.9999999999999689,
+     "expected_unconditional_loss": 13.0,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.12": {
+     "alive_to_boss": 0.9999999999821434,
+     "expected_unconditional_loss": 15.6,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.15": {
+     "alive_to_boss": 0.9999999762280506,
+     "expected_unconditional_loss": 19.5,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.18": {
+     "alive_to_boss": 0.9999953821623973,
+     "expected_unconditional_loss": 23.4,
+     "expected_remaining_lp_cond_alive": null
+    },
+    "p0.2": {
+     "alive_to_boss": 0.999928874044129,
+     "expected_unconditional_loss": 26.0,
+     "expected_remaining_lp_cond_alive": null
+    }
+   }
+  },
+  "marginal_hp_alive_gain": {
+   "p0.05": {
+    "18": 0.0001889491847956197,
+    "20": 1.9369043776816855e-05,
+    "22": 1.5597943840847808e-06,
+    "24": 1.0052171443753132e-07,
+    "25": 2.3587332115824048e-08,
+    "27": 1.1188024992504696e-09,
+    "28": 2.2681376203128498e-10,
+    "29": 4.3913190769214606e-11,
+    "30": 8.129120614264704e-12,
+    "40": 4.0069059368568143e-20
+   },
+   "p0.1": {
+    "18": 0.05501626684873327,
+    "20": 0.025134859332812304,
+    "22": 0.00902106503391063,
+    "24": 0.002591030536749032,
+    "25": 0.0012835197566303032,
+    "27": 0.000271330957099626,
+    "28": 0.00011612518328543669,
+    "29": 4.746386459682534e-05,
+    "30": 1.8549096509104044e-05,
+    "40": 1.6076786929537755e-10
+   },
+   "p0.15": {
+    "18": 0.08491366006526903,
+    "20": 0.09785715550774364,
+    "22": 0.08859386075750522,
+    "24": 0.06418714088061694,
+    "25": 0.05050017701636788,
+    "27": 0.026928947201115636,
+    "28": 0.018304643849124332,
+    "29": 0.011882636448276073,
+    "30": 0.007375429519619605,
+    "40": 6.528482437814585e-06
+   }
+  }
+ },
+ "Q31": {
+  "levels": {
+   "5": {
+    "胄": {
+     "hp": 728112,
+     "dps_req_R0": 6067.6,
+     "dps_req_R10": 5600.861538461539,
+     "dps_req_R20": 5200.8,
+     "dps_req_R30": 4854.08,
+     "dps_req_R40": 4550.7,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 1206576,
+     "hidden_dps_req_R20": 8618.4
+    },
+    "铳": {
+     "hp": 340200,
+     "dps_req_R0": 2835.0,
+     "dps_req_R10": 2616.923076923077,
+     "dps_req_R20": 2430.0,
+     "dps_req_R30": 2268.0,
+     "dps_req_R40": 2126.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 904176,
+     "hidden_dps_req_R20": 6458.4
+    },
+    "管": {
+     "hp": 740880,
+     "dps_req_R0": 6174.0,
+     "dps_req_R10": 5699.076923076923,
+     "dps_req_R20": 5292.0,
+     "dps_req_R30": 4939.2,
+     "dps_req_R40": 4630.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 1576848,
+     "hidden_dps_req_R20": 11263.2
+    },
+    "昆图斯": {
+     "hp": 734160,
+     "dps_req_R0": 6118.0,
+     "dps_req_R10": 5647.384615384615,
+     "dps_req_R20": 5244.0,
+     "dps_req_R30": 4894.4,
+     "dps_req_R40": 4588.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "阿利斯泰尔": {
+     "hp": 652680,
+     "dps_req_R0": 5439.0,
+     "dps_req_R10": 5020.615384615385,
+     "dps_req_R20": 4662.0,
+     "dps_req_R30": 4351.2,
+     "dps_req_R40": 4079.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "萨米": {
+     "hp": 746592,
+     "dps_req_R0": 6221.6,
+     "dps_req_R10": 5743.015384615384,
+     "dps_req_R20": 5332.8,
+     "dps_req_R30": 4977.28,
+     "dps_req_R40": 4666.2,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "械": {
+     "hp": 446880,
+     "dps_req_R0": 3724.0,
+     "dps_req_R10": 3437.5384615384614,
+     "dps_req_R20": 3192.0,
+     "dps_req_R30": 2979.2,
+     "dps_req_R40": 2793.0,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 921690,
+     "hidden_dps_req_R20": 6583.5
+    },
+    "茧": {
+     "hp": 697200,
+     "dps_req_R0": 5810.0,
+     "dps_req_R10": 5363.076923076923,
+     "dps_req_R20": 4980.0,
+     "dps_req_R30": 4648.0,
+     "dps_req_R40": 4357.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 1192212,
+     "hidden_dps_req_R20": 8515.8
+    },
+    "鳍": {
+     "hp": 388080,
+     "dps_req_R0": 3234.0,
+     "dps_req_R10": 2985.230769230769,
+     "dps_req_R20": 2772.0,
+     "dps_req_R30": 2587.2,
+     "dps_req_R40": 2425.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 918050,
+     "hidden_dps_req_R20": 6557.5
+    },
+    "矩兽": {
+     "hp": 278460,
+     "dps_req_R0": 2320.5,
+     "dps_req_R10": 2142.0,
+     "dps_req_R20": 1989.0,
+     "dps_req_R30": 1856.4,
+     "dps_req_R40": 1740.375,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    }
+   },
+   "11": {
+    "胄": {
+     "hp": 1820280,
+     "dps_req_R0": 15169.0,
+     "dps_req_R10": 14002.153846153846,
+     "dps_req_R20": 13002.0,
+     "dps_req_R30": 12135.2,
+     "dps_req_R40": 11376.75,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 3016440,
+     "hidden_dps_req_R20": 21546.0
+    },
+    "铳": {
+     "hp": 850500,
+     "dps_req_R0": 7087.5,
+     "dps_req_R10": 6542.307692307692,
+     "dps_req_R20": 6075.0,
+     "dps_req_R30": 5670.0,
+     "dps_req_R40": 5315.625,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 2260440,
+     "hidden_dps_req_R20": 16146.0
+    },
+    "管": {
+     "hp": 1852200,
+     "dps_req_R0": 15435.0,
+     "dps_req_R10": 14247.692307692309,
+     "dps_req_R20": 13230.0,
+     "dps_req_R30": 12348.0,
+     "dps_req_R40": 11576.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 3942120,
+     "hidden_dps_req_R20": 28158.0
+    },
+    "昆图斯": {
+     "hp": 1835400,
+     "dps_req_R0": 15295.0,
+     "dps_req_R10": 14118.461538461539,
+     "dps_req_R20": 13110.0,
+     "dps_req_R30": 12236.0,
+     "dps_req_R40": 11471.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "阿利斯泰尔": {
+     "hp": 1631700,
+     "dps_req_R0": 13597.5,
+     "dps_req_R10": 12551.538461538461,
+     "dps_req_R20": 11655.0,
+     "dps_req_R30": 10878.0,
+     "dps_req_R40": 10198.125,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "萨米": {
+     "hp": 1866480,
+     "dps_req_R0": 15554.0,
+     "dps_req_R10": 14357.538461538461,
+     "dps_req_R20": 13332.0,
+     "dps_req_R30": 12443.2,
+     "dps_req_R40": 11665.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "械": {
+     "hp": 1117200,
+     "dps_req_R0": 9310.0,
+     "dps_req_R10": 8593.846153846154,
+     "dps_req_R20": 7980.0,
+     "dps_req_R30": 7448.0,
+     "dps_req_R40": 6982.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 2304225,
+     "hidden_dps_req_R20": 16458.75
+    },
+    "茧": {
+     "hp": 1743000,
+     "dps_req_R0": 14525.0,
+     "dps_req_R10": 13407.692307692309,
+     "dps_req_R20": 12450.0,
+     "dps_req_R30": 11620.0,
+     "dps_req_R40": 10893.75,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 2980530,
+     "hidden_dps_req_R20": 21289.5
+    },
+    "鳍": {
+     "hp": 970200,
+     "dps_req_R0": 8085.0,
+     "dps_req_R10": 7463.076923076923,
+     "dps_req_R20": 6930.0,
+     "dps_req_R30": 6468.0,
+     "dps_req_R40": 6063.75,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 2295125,
+     "hidden_dps_req_R20": 16393.75
+    },
+    "矩兽": {
+     "hp": 696150,
+     "dps_req_R0": 5801.25,
+     "dps_req_R10": 5355.0,
+     "dps_req_R20": 4972.5,
+     "dps_req_R30": 4641.0,
+     "dps_req_R40": 4350.9375,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    }
+   },
+   "14": {
+    "胄": {
+     "hp": 2600400,
+     "dps_req_R0": 21670.0,
+     "dps_req_R10": 20003.076923076922,
+     "dps_req_R20": 18574.285714285714,
+     "dps_req_R30": 17336.0,
+     "dps_req_R40": 16252.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 4309200,
+     "hidden_dps_req_R20": 30780.0
+    },
+    "铳": {
+     "hp": 1215000,
+     "dps_req_R0": 10125.0,
+     "dps_req_R10": 9346.153846153846,
+     "dps_req_R20": 8678.57142857143,
+     "dps_req_R30": 8100.0,
+     "dps_req_R40": 7593.75,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 3229200,
+     "hidden_dps_req_R20": 23065.714285714286
+    },
+    "管": {
+     "hp": 2646000,
+     "dps_req_R0": 22050.0,
+     "dps_req_R10": 20353.846153846152,
+     "dps_req_R20": 18900.0,
+     "dps_req_R30": 17640.0,
+     "dps_req_R40": 16537.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 5631600,
+     "hidden_dps_req_R20": 40225.71428571428
+    },
+    "昆图斯": {
+     "hp": 2622000,
+     "dps_req_R0": 21850.0,
+     "dps_req_R10": 20169.23076923077,
+     "dps_req_R20": 18728.571428571428,
+     "dps_req_R30": 17480.0,
+     "dps_req_R40": 16387.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "阿利斯泰尔": {
+     "hp": 2331000,
+     "dps_req_R0": 19425.0,
+     "dps_req_R10": 17930.76923076923,
+     "dps_req_R20": 16650.0,
+     "dps_req_R30": 15540.0,
+     "dps_req_R40": 14568.75,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "萨米": {
+     "hp": 2666400,
+     "dps_req_R0": 22220.0,
+     "dps_req_R10": 20510.76923076923,
+     "dps_req_R20": 19045.714285714286,
+     "dps_req_R30": 17776.0,
+     "dps_req_R40": 16665.0,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "械": {
+     "hp": 1596000,
+     "dps_req_R0": 13300.0,
+     "dps_req_R10": 12276.923076923076,
+     "dps_req_R20": 11400.0,
+     "dps_req_R30": 10640.0,
+     "dps_req_R40": 9975.0,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 3291750,
+     "hidden_dps_req_R20": 23512.5
+    },
+    "茧": {
+     "hp": 2490000,
+     "dps_req_R0": 20750.0,
+     "dps_req_R10": 19153.846153846152,
+     "dps_req_R20": 17785.714285714286,
+     "dps_req_R30": 16600.0,
+     "dps_req_R40": 15562.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 4257900,
+     "hidden_dps_req_R20": 30413.571428571428
+    },
+    "鳍": {
+     "hp": 1386000,
+     "dps_req_R0": 11550.0,
+     "dps_req_R10": 10661.538461538461,
+     "dps_req_R20": 9900.0,
+     "dps_req_R30": 9240.0,
+     "dps_req_R40": 8662.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 3278750,
+     "hidden_dps_req_R20": 23419.64285714286
+    },
+    "矩兽": {
+     "hp": 994500,
+     "dps_req_R0": 8287.5,
+     "dps_req_R10": 7650.0,
+     "dps_req_R20": 7103.571428571428,
+     "dps_req_R30": 6630.0,
+     "dps_req_R40": 6215.625,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    }
+   },
+   "16": {
+    "胄": {
+     "hp": 3178267,
+     "dps_req_R0": 26485.558333333334,
+     "dps_req_R10": 24448.207692307693,
+     "dps_req_R20": 22701.907142857144,
+     "dps_req_R30": 21188.446666666667,
+     "dps_req_R40": 19864.16875,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 5266800,
+     "hidden_dps_req_R20": 37620.0
+    },
+    "铳": {
+     "hp": 1485000,
+     "dps_req_R0": 12375.0,
+     "dps_req_R10": 11423.076923076924,
+     "dps_req_R20": 10607.142857142857,
+     "dps_req_R30": 9900.0,
+     "dps_req_R40": 9281.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 3946800,
+     "hidden_dps_req_R20": 28191.428571428572
+    },
+    "管": {
+     "hp": 3234000,
+     "dps_req_R0": 26950.0,
+     "dps_req_R10": 24876.923076923078,
+     "dps_req_R20": 23100.0,
+     "dps_req_R30": 21560.0,
+     "dps_req_R40": 20212.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 6883067,
+     "hidden_dps_req_R20": 49164.764285714286
+    },
+    "昆图斯": {
+     "hp": 3204667,
+     "dps_req_R0": 26705.558333333334,
+     "dps_req_R10": 24651.284615384615,
+     "dps_req_R20": 22890.47857142857,
+     "dps_req_R30": 21364.446666666667,
+     "dps_req_R40": 20029.16875,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "阿利斯泰尔": {
+     "hp": 2849000,
+     "dps_req_R0": 23741.666666666668,
+     "dps_req_R10": 21915.384615384617,
+     "dps_req_R20": 20350.0,
+     "dps_req_R30": 18993.333333333332,
+     "dps_req_R40": 17806.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "萨米": {
+     "hp": 3258933,
+     "dps_req_R0": 27157.775,
+     "dps_req_R10": 25068.715384615385,
+     "dps_req_R20": 23278.092857142856,
+     "dps_req_R30": 21726.22,
+     "dps_req_R40": 20368.33125,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "械": {
+     "hp": 1950667,
+     "dps_req_R0": 16255.558333333332,
+     "dps_req_R10": 15005.13076923077,
+     "dps_req_R20": 13933.335714285715,
+     "dps_req_R30": 13004.446666666667,
+     "dps_req_R40": 12191.66875,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 4023250,
+     "hidden_dps_req_R20": 28737.5
+    },
+    "茧": {
+     "hp": 3043333,
+     "dps_req_R0": 25361.108333333334,
+     "dps_req_R10": 23410.253846153846,
+     "dps_req_R20": 21738.092857142856,
+     "dps_req_R30": 20288.886666666665,
+     "dps_req_R40": 19020.83125,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 5204100,
+     "hidden_dps_req_R20": 37172.142857142855
+    },
+    "鳍": {
+     "hp": 1694000,
+     "dps_req_R0": 14116.666666666666,
+     "dps_req_R10": 13030.76923076923,
+     "dps_req_R20": 12100.0,
+     "dps_req_R30": 11293.333333333334,
+     "dps_req_R40": 10587.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 4007361,
+     "hidden_dps_req_R20": 28624.007142857143
+    },
+    "矩兽": {
+     "hp": 1215500,
+     "dps_req_R0": 10129.166666666666,
+     "dps_req_R10": 9350.0,
+     "dps_req_R20": 8682.142857142857,
+     "dps_req_R30": 8103.333333333333,
+     "dps_req_R40": 7596.875,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    }
+   },
+   "20": {
+    "胄": {
+     "hp": 4334000,
+     "dps_req_R0": 36116.666666666664,
+     "dps_req_R10": 33338.46153846154,
+     "dps_req_R20": 30957.14285714286,
+     "dps_req_R30": 28893.333333333332,
+     "dps_req_R40": 27087.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 7182000,
+     "hidden_dps_req_R20": 51300.0
+    },
+    "铳": {
+     "hp": 2025000,
+     "dps_req_R0": 16875.0,
+     "dps_req_R10": 15576.923076923076,
+     "dps_req_R20": 14464.285714285714,
+     "dps_req_R30": 13500.0,
+     "dps_req_R40": 12656.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 5382000,
+     "hidden_dps_req_R20": 38442.857142857145
+    },
+    "管": {
+     "hp": 4410000,
+     "dps_req_R0": 36750.0,
+     "dps_req_R10": 33923.07692307692,
+     "dps_req_R20": 31500.0,
+     "dps_req_R30": 29400.0,
+     "dps_req_R40": 27562.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 9386000,
+     "hidden_dps_req_R20": 67042.85714285714
+    },
+    "昆图斯": {
+     "hp": 4370000,
+     "dps_req_R0": 36416.666666666664,
+     "dps_req_R10": 33615.38461538462,
+     "dps_req_R20": 31214.285714285714,
+     "dps_req_R30": 29133.333333333332,
+     "dps_req_R40": 27312.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "阿利斯泰尔": {
+     "hp": 3885000,
+     "dps_req_R0": 32375.0,
+     "dps_req_R10": 29884.615384615383,
+     "dps_req_R20": 27750.0,
+     "dps_req_R30": 25900.0,
+     "dps_req_R40": 24281.25,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "萨米": {
+     "hp": 4444000,
+     "dps_req_R0": 37033.333333333336,
+     "dps_req_R10": 34184.61538461538,
+     "dps_req_R20": 31742.85714285714,
+     "dps_req_R30": 29626.666666666668,
+     "dps_req_R40": 27775.0,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    },
+    "械": {
+     "hp": 2660000,
+     "dps_req_R0": 22166.666666666668,
+     "dps_req_R10": 20461.53846153846,
+     "dps_req_R20": 19000.0,
+     "dps_req_R30": 17733.333333333332,
+     "dps_req_R40": 16625.0,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 5486250,
+     "hidden_dps_req_R20": 39187.5
+    },
+    "茧": {
+     "hp": 4150000,
+     "dps_req_R0": 34583.333333333336,
+     "dps_req_R10": 31923.076923076922,
+     "dps_req_R20": 29642.85714285714,
+     "dps_req_R30": 27666.666666666668,
+     "dps_req_R40": 25937.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 7096500,
+     "hidden_dps_req_R20": 50689.28571428572
+    },
+    "鳍": {
+     "hp": 2310000,
+     "dps_req_R0": 19250.0,
+     "dps_req_R10": 17769.23076923077,
+     "dps_req_R20": 16500.0,
+     "dps_req_R30": 15400.0,
+     "dps_req_R40": 14437.5,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": 5464583,
+     "hidden_dps_req_R20": 39032.735714285714
+    },
+    "矩兽": {
+     "hp": 1657500,
+     "dps_req_R0": 13812.5,
+     "dps_req_R10": 12750.0,
+     "dps_req_R20": 11839.285714285714,
+     "dps_req_R30": 11050.0,
+     "dps_req_R40": 10359.375,
+     "lp_needed_at_dps_50k": 0,
+     "lp_needed_at_dps_80k": 0,
+     "lp_needed_at_dps_120k": 0,
+     "hidden_hp": null,
+     "hidden_dps_req_R20": null
+    }
+   }
+  },
+  "note": "胜利条件 T = H / (DPS) <= 120 + R，R为进入领袖轮时剩余目标生命（单人）；DPS_req(R)=H/(120+R)。不含转阶段/机制折算。"
+ },
+ "Q32": {
+  "trigger_rule": "个人规程等级5+：通过第14回合后 已激活盟约总层数>350 且剩余LP>1；联机险境+：全队总层数>1200 且 队伍总LP>1。",
+  "solo_layer_prob": {
+   "mu220_sd50": 0.004527111132967332,
+   "mu220_sd70": 0.0311407959454989,
+   "mu220_sd90": 0.0735292596096484,
+   "mu260_sd50": 0.0351478935840388,
+   "mu260_sd70": 0.0980302362496892,
+   "mu260_sd90": 0.15731470622550503,
+   "mu300_sd50": 0.15624764502125466,
+   "mu300_sd70": 0.23532293651267644,
+   "mu300_sd90": 0.2873608970297403,
+   "mu340_sd50": 0.4168338365175577,
+   "mu340_sd70": 0.4403823076297575,
+   "mu340_sd90": 0.4535621029950777
+  },
+  "solo_joint_examples": {
+   "mu260_sd70_hp25_p0.1": {
+    "p_layers": 0.0980302362496892,
+    "p_lp_gt1": 0.9976476402405924,
+    "joint_independent": 0.09779963386673021
+   },
+   "mu260_sd70_hp28_p0.1": {
+    "p_layers": 0.0980302362496892,
+    "p_lp_gt1": 0.9998071713730015,
+    "joint_independent": 0.09801133321382884
+   },
+   "mu260_sd70_hp40_p0.12": {
+    "p_layers": 0.0980302362496892,
+    "p_lp_gt1": 0.9999999633119485,
+    "joint_independent": 0.09803023265315085
+   },
+   "mu260_sd70_hp22_p0.08": {
+    "p_layers": 0.0980302362496892,
+    "p_lp_gt1": 0.9984354021474949,
+    "joint_independent": 0.09787685835257239
+   },
+   "mu300_sd60_hp25_p0.1": {
+    "p_layers": 0.19998728070700555,
+    "p_lp_gt1": 0.9976476402405924,
+    "joint_independent": 0.19951683867547704
+   },
+   "mu300_sd60_hp28_p0.1": {
+    "p_layers": 0.19998728070700555,
+    "p_lp_gt1": 0.9998071713730015,
+    "joint_independent": 0.19994871743424966
+   },
+   "mu300_sd60_hp40_p0.12": {
+    "p_layers": 0.19998728070700555,
+    "p_lp_gt1": 0.9999999633119485,
+    "joint_independent": 0.1999872733698619
+   },
+   "mu300_sd60_hp22_p0.08": {
+    "p_layers": 0.19998728070700555,
+    "p_lp_gt1": 0.9984354021474949,
+    "joint_independent": 0.19967438103708304
+   },
+   "mu220_sd80_hp25_p0.1": {
+    "p_layers": 0.05141878946481848,
+    "p_lp_gt1": 0.9976476402405924,
+    "joint_independent": 0.05129783397360399
+   },
+   "mu220_sd80_hp28_p0.1": {
+    "p_layers": 0.05141878946481848,
+    "p_lp_gt1": 0.9998071713730015,
+    "joint_independent": 0.05140887445024405
+   },
+   "mu220_sd80_hp40_p0.12": {
+    "p_layers": 0.05141878946481848,
+    "p_lp_gt1": 0.9999999633119485,
+    "joint_independent": 0.05141878757836329
+   },
+   "mu220_sd80_hp22_p0.08": {
+    "p_layers": 0.05141878946481848,
+    "p_lp_gt1": 0.9984354021474949,
+    "joint_independent": 0.051338339737243416
+   }
+  },
+  "multi_team_layer_prob": {
+   "mu220_rho0.0": 0.011031378593261754,
+   "mu220_rho0.3": 0.048374558936516654,
+   "mu220_rho0.6": 0.08563884067208027,
+   "mu260_rho0.0": 0.12580893318711373,
+   "mu260_rho0.3": 0.2027872586679733,
+   "mu260_rho0.6": 0.2466334335126158,
+   "mu300_rho0.0": 0.49857520917031617,
+   "mu300_rho0.3": 0.4989663470508221,
+   "mu300_rho0.6": 0.4991485234553812,
+   "mu340_rho0.0": 0.8727079975755041,
+   "mu340_rho0.3": 0.7957467516043206,
+   "mu340_rho0.6": 0.7520178841655398
+  },
+  "hidden_dps_req_R20": {
+   "5": {
+    "胄": 8618.4,
+    "铳": 6458.4,
+    "管": 11263.2,
+    "昆图斯": null,
+    "阿利斯泰尔": null,
+    "萨米": null,
+    "械": 6583.5,
+    "茧": 8515.8,
+    "鳍": 6557.5,
+    "矩兽": null
+   },
+   "11": {
+    "胄": 21546.0,
+    "铳": 16146.0,
+    "管": 28158.0,
+    "昆图斯": null,
+    "阿利斯泰尔": null,
+    "萨米": null,
+    "械": 16458.8,
+    "茧": 21289.5,
+    "鳍": 16393.8,
+    "矩兽": null
+   },
+   "16": {
+    "胄": 37620.0,
+    "铳": 28191.4,
+    "管": 49164.8,
+    "昆图斯": null,
+    "阿利斯泰尔": null,
+    "萨米": null,
+    "械": 28737.5,
+    "茧": 37172.1,
+    "鳍": 28624.0,
+    "矩兽": null
+   },
+   "20": {
+    "胄": 51300.0,
+    "铳": 38442.9,
+    "管": 67042.9,
+    "昆图斯": null,
+    "阿利斯泰尔": null,
+    "萨米": null,
+    "械": 39187.5,
+    "茧": 50689.3,
+    "鳍": 39032.7,
+    "矩兽": null
+   }
+  }
+ },
+ "Q33": {
+  "independence": {
+   "0.1": {
+    "all4_pass": 0.00010000000000000002,
+    "at_least_1_pass": 0.3439,
+    "at_least_2_pass": 0.05230000000000001,
+    "at_least_1_alive_at_boss": 0.3439
+   },
+   "0.2": {
+    "all4_pass": 0.0016000000000000003,
+    "at_least_1_pass": 0.5903999999999999,
+    "at_least_2_pass": 0.18080000000000007,
+    "at_least_1_alive_at_boss": 0.5903999999999999
+   },
+   "0.3": {
+    "all4_pass": 0.0081,
+    "at_least_1_pass": 0.7599,
+    "at_least_2_pass": 0.3483,
+    "at_least_1_alive_at_boss": 0.7599
+   },
+   "0.4": {
+    "all4_pass": 0.025600000000000005,
+    "at_least_1_pass": 0.8704000000000001,
+    "at_least_2_pass": 0.5248000000000002,
+    "at_least_1_alive_at_boss": 0.8704000000000001
+   },
+   "0.5": {
+    "all4_pass": 0.0625,
+    "at_least_1_pass": 0.9375,
+    "at_least_2_pass": 0.6875,
+    "at_least_1_alive_at_boss": 0.9375
+   },
+   "0.6": {
+    "all4_pass": 0.1296,
+    "at_least_1_pass": 0.9744,
+    "at_least_2_pass": 0.8208,
+    "at_least_1_alive_at_boss": 0.9744
+   },
+   "0.7": {
+    "all4_pass": 0.24009999999999995,
+    "at_least_1_pass": 0.9919,
+    "at_least_2_pass": 0.9162999999999999,
+    "at_least_1_alive_at_boss": 0.9919
+   },
+   "0.8": {
+    "all4_pass": 0.4096000000000001,
+    "at_least_1_pass": 0.9984,
+    "at_least_2_pass": 0.9728000000000001,
+    "at_least_1_alive_at_boss": 0.9984
+   },
+   "0.9": {
+    "all4_pass": 0.6561,
+    "at_least_1_pass": 0.9999,
+    "at_least_2_pass": 0.9963,
+    "at_least_1_alive_at_boss": 0.9999
+   }
+  },
+  "carry_threshold_formula": "d_min = (n+1)*h0/(120+R+r) - D",
+  "carry_threshold_examples": {
+   "n3_D80000_R40_r20": {
+    "h0": 4410000,
+    "d_min": 18000.0,
+    "time_budget": 180,
+    "team_hp": 17640000
+   },
+   "n3_D100000_R40_r20": {
+    "h0": 4410000,
+    "d_min": -2000.0,
+    "time_budget": 180,
+    "team_hp": 17640000
+   },
+   "n3_D120000_R20_r10": {
+    "h0": 4410000,
+    "d_min": -2400.0,
+    "time_budget": 150,
+    "team_hp": 17640000
+   },
+   "n2_D60000_R30_r20": {
+    "h0": 4410000,
+    "d_min": 17823.5294117647,
+    "time_budget": 170,
+    "team_hp": 13230000
+   },
+   "n3_D150000_R10_r10": {
+    "h0": 4410000,
+    "d_min": -24000.0,
+    "time_budget": 140,
+    "team_hp": 17640000
+   }
+  },
+  "one_carry_three_weak": {
+   "SP20_管_Dweak30000_R20": 96000.0,
+   "SP20_管_Dweak30000_R40": 80250.0,
+   "SP20_管_Dweak30000_R60": 68000.0,
+   "SP20_管_Dweak60000_R20": 66000.0,
+   "SP20_管_Dweak60000_R40": 50250.0,
+   "SP20_管_Dweak60000_R60": 38000.0,
+   "SP20_胄_Dweak30000_R20": 93828.57142857143,
+   "SP20_胄_Dweak30000_R40": 78350.0,
+   "SP20_胄_Dweak30000_R60": 66311.11111111111,
+   "SP20_胄_Dweak60000_R20": 63828.571428571435,
+   "SP20_胄_Dweak60000_R40": 48350.0,
+   "SP20_胄_Dweak60000_R60": 36311.11111111111,
+   "SP14_管_Dweak30000_R20": 45600.0,
+   "SP14_管_Dweak30000_R40": 36150.0,
+   "SP14_管_Dweak30000_R60": 28800.0,
+   "SP14_管_Dweak60000_R20": 15600.0,
+   "SP14_管_Dweak60000_R40": 6150.0,
+   "SP14_管_Dweak60000_R60": -1200.0
+  }
+ },
+ "Q34": {
+  "formula": "4人独立完美率q；至少1人完美即可有helper(上限2人)。helper消除比例c∈[0,1]；期望团队LP损失比(有联防/无联防) = (1-q)^3 * 1 + (1-(1-q)^3)*(1-c)。",
+  "table": {
+   "q0.5": {
+    "c0.5": {
+     "lp_loss_ratio": 0.5625,
+     "lp_saved_pct": 0.4375
+    },
+    "c0.8": {
+     "lp_loss_ratio": 0.29999999999999993,
+     "lp_saved_pct": 0.7000000000000001
+    },
+    "c1.0": {
+     "lp_loss_ratio": 0.125,
+     "lp_saved_pct": 0.875
+    },
+    "prob_no_helper_all_fail": 0.0625,
+    "prob_at_least_1_helper": 0.9375,
+    "prob_at_least_2_helpers": 0.6875,
+    "expected_helpers": 2.0
+   },
+   "q0.6": {
+    "c0.5": {
+     "lp_loss_ratio": 0.532,
+     "lp_saved_pct": 0.46799999999999997
+    },
+    "c0.8": {
+     "lp_loss_ratio": 0.2512,
+     "lp_saved_pct": 0.7488
+    },
+    "c1.0": {
+     "lp_loss_ratio": 0.06400000000000002,
+     "lp_saved_pct": 0.9359999999999999
+    },
+    "prob_no_helper_all_fail": 0.025600000000000005,
+    "prob_at_least_1_helper": 0.9744,
+    "prob_at_least_2_helpers": 0.8208,
+    "expected_helpers": 2.4
+   },
+   "q0.7": {
+    "c0.5": {
+     "lp_loss_ratio": 0.5135,
+     "lp_saved_pct": 0.48650000000000004
+    },
+    "c0.8": {
+     "lp_loss_ratio": 0.22159999999999996,
+     "lp_saved_pct": 0.7784
+    },
+    "c1.0": {
+     "lp_loss_ratio": 0.027000000000000014,
+     "lp_saved_pct": 0.973
+    },
+    "prob_no_helper_all_fail": 0.008100000000000005,
+    "prob_at_least_1_helper": 0.9919,
+    "prob_at_least_2_helpers": 0.9162999999999999,
+    "expected_helpers": 2.8
+   },
+   "q0.8": {
+    "c0.5": {
+     "lp_loss_ratio": 0.504,
+     "lp_saved_pct": 0.496
+    },
+    "c0.8": {
+     "lp_loss_ratio": 0.20639999999999997,
+     "lp_saved_pct": 0.7936000000000001
+    },
+    "c1.0": {
+     "lp_loss_ratio": 0.007999999999999995,
+     "lp_saved_pct": 0.992
+    },
+    "prob_no_helper_all_fail": 0.0015999999999999986,
+    "prob_at_least_1_helper": 0.9984,
+    "prob_at_least_2_helpers": 0.9728000000000001,
+    "expected_helpers": 3.2
+   },
+   "q0.9": {
+    "c0.5": {
+     "lp_loss_ratio": 0.5005,
+     "lp_saved_pct": 0.49950000000000006
+    },
+    "c0.8": {
+     "lp_loss_ratio": 0.20079999999999995,
+     "lp_saved_pct": 0.7992
+    },
+    "c1.0": {
+     "lp_loss_ratio": 0.0009999999999999994,
+     "lp_saved_pct": 0.999
+    },
+    "prob_no_helper_all_fail": 9.999999999999991e-05,
+    "prob_at_least_1_helper": 0.9999,
+    "prob_at_least_2_helpers": 0.9963,
+    "expected_helpers": 3.6
+   }
+  },
+  "expected_lp_saved_per_round_in_mu_units": {
+   "q0.5_c0.5": 0.875,
+   "q0.5_c0.8": 1.4000000000000001,
+   "q0.5_c1.0": 1.75,
+   "q0.6_c0.5": 0.7488,
+   "q0.6_c0.8": 1.19808,
+   "q0.6_c1.0": 1.4976,
+   "q0.7_c0.5": 0.5838000000000001,
+   "q0.7_c0.8": 0.9340800000000002,
+   "q0.7_c1.0": 1.1676000000000002,
+   "q0.8_c0.5": 0.39679999999999993,
+   "q0.8_c0.8": 0.6348799999999999,
+   "q0.8_c1.0": 0.7935999999999999
+  }
+ },
+ "Q35": {
+  "q0.6_self0.2": {
+   "prob_at_least_one_strong_teammate": 0.9359999999999999,
+   "prob_no_strong_teammate": 0.06400000000000002,
+   "prob_self_must_carry": 0.051200000000000016
+  },
+  "q0.6_self0.4": {
+   "prob_at_least_one_strong_teammate": 0.9359999999999999,
+   "prob_no_strong_teammate": 0.06400000000000002,
+   "prob_self_must_carry": 0.03840000000000001
+  },
+  "q0.6_self0.6": {
+   "prob_at_least_one_strong_teammate": 0.9359999999999999,
+   "prob_no_strong_teammate": 0.06400000000000002,
+   "prob_self_must_carry": 0.025600000000000008
+  },
+  "q0.7_self0.2": {
+   "prob_at_least_one_strong_teammate": 0.973,
+   "prob_no_strong_teammate": 0.027000000000000014,
+   "prob_self_must_carry": 0.02160000000000001
+  },
+  "q0.7_self0.4": {
+   "prob_at_least_one_strong_teammate": 0.973,
+   "prob_no_strong_teammate": 0.027000000000000014,
+   "prob_self_must_carry": 0.016200000000000006
+  },
+  "q0.7_self0.6": {
+   "prob_at_least_one_strong_teammate": 0.973,
+   "prob_no_strong_teammate": 0.027000000000000014,
+   "prob_self_must_carry": 0.010800000000000006
+  },
+  "q0.8_self0.2": {
+   "prob_at_least_one_strong_teammate": 0.992,
+   "prob_no_strong_teammate": 0.007999999999999995,
+   "prob_self_must_carry": 0.006399999999999996
+  },
+  "q0.8_self0.4": {
+   "prob_at_least_one_strong_teammate": 0.992,
+   "prob_no_strong_teammate": 0.007999999999999995,
+   "prob_self_must_carry": 0.004799999999999997
+  },
+  "q0.8_self0.6": {
+   "prob_at_least_one_strong_teammate": 0.992,
+   "prob_no_strong_teammate": 0.007999999999999995,
+   "prob_self_must_carry": 0.003199999999999998
+  },
+  "q0.9_self0.2": {
+   "prob_at_least_one_strong_teammate": 0.999,
+   "prob_no_strong_teammate": 0.0009999999999999994,
+   "prob_self_must_carry": 0.0007999999999999995
+  },
+  "q0.9_self0.4": {
+   "prob_at_least_one_strong_teammate": 0.999,
+   "prob_no_strong_teammate": 0.0009999999999999994,
+   "prob_self_must_carry": 0.0005999999999999996
+  },
+  "q0.9_self0.6": {
+   "prob_at_least_one_strong_teammate": 0.999,
+   "prob_no_strong_teammate": 0.0009999999999999994,
+   "prob_self_must_carry": 0.00039999999999999975
+  }
+ },
+ "Q36": {
+  "source_note": "外部强化学习模拟器统计（garrison-rl, sp5_draw_final.json, 10677条混合难度训练记录），仅作相对难度/盟约适配校准，不是本报告的纯数学结果。",
+  "boss_overall": {
+   "胄": {
+    "n": 1051,
+    "win_rate": 0.6822074215033301,
+    "hi_win_rate": 0.5032679738562091,
+    "lo_win_rate": 0.9316628701594533
+   },
+   "铳": {
+    "n": 1058,
+    "win_rate": 0.6956521739130435,
+    "hi_win_rate": 0.48976109215017066,
+    "lo_win_rate": 0.951271186440678
+   },
+   "管": {
+    "n": 1164,
+    "win_rate": 0.5833333333333334,
+    "hi_win_rate": 0.3456221198156682,
+    "lo_win_rate": 0.884990253411306
+   },
+   "昆图斯": {
+    "n": 1047,
+    "win_rate": 0.5759312320916905,
+    "hi_win_rate": 0.2914485165794066,
+    "lo_win_rate": 0.919831223628692
+   },
+   "阿利斯泰尔": {
+    "n": 1035,
+    "win_rate": 0.6057971014492753,
+    "hi_win_rate": 0.3961937716262976,
+    "lo_win_rate": 0.8708971553610503
+   },
+   "萨米": {
+    "n": 1017,
+    "win_rate": 0.5978367748279253,
+    "hi_win_rate": 0.3858407079646018,
+    "lo_win_rate": 0.8628318584070797
+   },
+   "械": {
+    "n": 1079,
+    "win_rate": 0.5792400370713624,
+    "hi_win_rate": 0.41318327974276525,
+    "lo_win_rate": 0.8052516411378556
+   },
+   "茧": {
+    "n": 1094,
+    "win_rate": 0.29341864716636196,
+    "hi_win_rate": 0.08548387096774193,
+    "lo_win_rate": 0.5654008438818565
+   },
+   "鳍": {
+    "n": 1059,
+    "win_rate": 0.773371104815864,
+    "hi_win_rate": 0.6233552631578947,
+    "lo_win_rate": 0.975609756097561
+   },
+   "矩兽": {
+    "n": 1073,
+    "win_rate": 0.31127679403541475,
+    "hi_win_rate": 0.039316239316239315,
+    "lo_win_rate": 0.6372950819672131
+   }
+  },
+  "boss_main": {
+   "胄": {
+    "谢拉格": {
+     "n": 161,
+     "win_rate": 0.5900621118012422
+    },
+    "乌萨斯": {
+     "n": 175,
+     "win_rate": 0.7028571428571428
+    },
+    "莱塔尼亚": {
+     "n": 208,
+     "win_rate": 0.8173076923076923
+    },
+    "阿戈尔": {
+     "n": 151,
+     "win_rate": 0.5562913907284768
+    },
+    "维多利亚": {
+     "n": 174,
+     "win_rate": 0.6896551724137931
+    },
+    "萨尔贡": {
+     "n": 182,
+     "win_rate": 0.6868131868131868
+    }
+   },
+   "铳": {
+    "谢拉格": {
+     "n": 171,
+     "win_rate": 0.6783625730994152
+    },
+    "乌萨斯": {
+     "n": 178,
+     "win_rate": 0.6685393258426966
+    },
+    "莱塔尼亚": {
+     "n": 195,
+     "win_rate": 0.8307692307692308
+    },
+    "阿戈尔": {
+     "n": 168,
+     "win_rate": 0.5773809523809523
+    },
+    "维多利亚": {
+     "n": 188,
+     "win_rate": 0.675531914893617
+    },
+    "萨尔贡": {
+     "n": 158,
+     "win_rate": 0.7278481012658228
+    }
+   },
+   "管": {
+    "谢拉格": {
+     "n": 187,
+     "win_rate": 0.5187165775401069
+    },
+    "乌萨斯": {
+     "n": 216,
+     "win_rate": 0.6296296296296297
+    },
+    "莱塔尼亚": {
+     "n": 223,
+     "win_rate": 0.672645739910314
+    },
+    "阿戈尔": {
+     "n": 202,
+     "win_rate": 0.5841584158415841
+    },
+    "维多利亚": {
+     "n": 161,
+     "win_rate": 0.5093167701863354
+    },
+    "萨尔贡": {
+     "n": 175,
+     "win_rate": 0.5485714285714286
+    }
+   },
+   "昆图斯": {
+    "谢拉格": {
+     "n": 149,
+     "win_rate": 0.5906040268456376
+    },
+    "乌萨斯": {
+     "n": 203,
+     "win_rate": 0.5812807881773399
+    },
+    "莱塔尼亚": {
+     "n": 204,
+     "win_rate": 0.6127450980392157
+    },
+    "阿戈尔": {
+     "n": 181,
+     "win_rate": 0.5966850828729282
+    },
+    "维多利亚": {
+     "n": 157,
+     "win_rate": 0.5732484076433121
+    },
+    "萨尔贡": {
+     "n": 153,
+     "win_rate": 0.48366013071895425
+    }
+   },
+   "阿利斯泰尔": {
+    "谢拉格": {
+     "n": 189,
+     "win_rate": 0.6878306878306878
+    },
+    "乌萨斯": {
+     "n": 176,
+     "win_rate": 0.5511363636363636
+    },
+    "莱塔尼亚": {
+     "n": 197,
+     "win_rate": 0.7461928934010152
+    },
+    "阿戈尔": {
+     "n": 151,
+     "win_rate": 0.6556291390728477
+    },
+    "维多利亚": {
+     "n": 169,
+     "win_rate": 0.5502958579881657
+    },
+    "萨尔贡": {
+     "n": 153,
+     "win_rate": 0.39869281045751637
+    }
+   },
+   "萨米": {
+    "谢拉格": {
+     "n": 152,
+     "win_rate": 0.5855263157894737
+    },
+    "乌萨斯": {
+     "n": 172,
+     "win_rate": 0.6104651162790697
+    },
+    "莱塔尼亚": {
+     "n": 169,
+     "win_rate": 0.6568047337278107
+    },
+    "阿戈尔": {
+     "n": 166,
+     "win_rate": 0.6506024096385542
+    },
+    "维多利亚": {
+     "n": 165,
+     "win_rate": 0.5757575757575758
+    },
+    "萨尔贡": {
+     "n": 193,
+     "win_rate": 0.5181347150259067
+    }
+   },
+   "械": {
+    "谢拉格": {
+     "n": 184,
+     "win_rate": 0.6032608695652174
+    },
+    "乌萨斯": {
+     "n": 200,
+     "win_rate": 0.57
+    },
+    "莱塔尼亚": {
+     "n": 227,
+     "win_rate": 0.7797356828193832
+    },
+    "阿戈尔": {
+     "n": 116,
+     "win_rate": 0.20689655172413793
+    },
+    "维多利亚": {
+     "n": 178,
+     "win_rate": 0.5730337078651685
+    },
+    "萨尔贡": {
+     "n": 174,
+     "win_rate": 0.5574712643678161
+    }
+   },
+   "茧": {
+    "谢拉格": {
+     "n": 173,
+     "win_rate": 0.2832369942196532
+    },
+    "乌萨斯": {
+     "n": 187,
+     "win_rate": 0.2887700534759358
+    },
+    "莱塔尼亚": {
+     "n": 239,
+     "win_rate": 0.37656903765690375
+    },
+    "阿戈尔": {
+     "n": 130,
+     "win_rate": 0.17692307692307693
+    },
+    "维多利亚": {
+     "n": 197,
+     "win_rate": 0.3096446700507614
+    },
+    "萨尔贡": {
+     "n": 168,
+     "win_rate": 0.2619047619047619
+    }
+   },
+   "鳍": {
+    "谢拉格": {
+     "n": 160,
+     "win_rate": 0.7375
+    },
+    "乌萨斯": {
+     "n": 174,
+     "win_rate": 0.867816091954023
+    },
+    "莱塔尼亚": {
+     "n": 192,
+     "win_rate": 0.890625
+    },
+    "阿戈尔": {
+     "n": 163,
+     "win_rate": 0.6196319018404908
+    },
+    "维多利亚": {
+     "n": 189,
+     "win_rate": 0.7037037037037037
+    },
+    "萨尔贡": {
+     "n": 181,
+     "win_rate": 0.8011049723756906
+    }
+   },
+   "矩兽": {
+    "谢拉格": {
+     "n": 165,
+     "win_rate": 0.2
+    },
+    "乌萨斯": {
+     "n": 218,
+     "win_rate": 0.42201834862385323
+    },
+    "莱塔尼亚": {
+     "n": 207,
+     "win_rate": 0.34299516908212563
+    },
+    "阿戈尔": {
+     "n": 153,
+     "win_rate": 0.24836601307189543
+    },
+    "维多利亚": {
+     "n": 167,
+     "win_rate": 0.30538922155688625
+    },
+    "萨尔贡": {
+     "n": 163,
+     "win_rate": 0.3006134969325153
+    }
+   }
+  },
+  "main_overall": {
+   "谢拉格": {
+    "n": 1691,
+    "win_rate": 0.547604967474867
+   },
+   "乌萨斯": {
+    "n": 1899,
+    "win_rate": 0.5839915745129015
+   },
+   "莱塔尼亚": {
+    "n": 2061,
+    "win_rate": 0.6666666666666666
+   },
+   "阿戈尔": {
+    "n": 1581,
+    "win_rate": 0.5060088551549652
+   },
+   "维多利亚": {
+    "n": 1745,
+    "win_rate": 0.546704871060172
+   },
+   "萨尔贡": {
+    "n": 1700,
+    "win_rate": 0.5329411764705883
+   }
+  },
+  "second_overall": {
+   "docShip": {
+    "n": 1382,
+    "win_rate": 0.5882778581765558
+   },
+   "steadShip": {
+    "n": 1306,
+    "win_rate": 0.5673813169984686
+   },
+   "arcaneShip": {
+    "n": 1440,
+    "win_rate": 0.5986111111111111
+   },
+   "preciShip": {
+    "n": 1366,
+    "win_rate": 0.5702781844802343
+   },
+   "deputShip": {
+    "n": 1347,
+    "win_rate": 0.5605048255382331
+   },
+   "skillfulShip": {
+    "n": 1224,
+    "win_rate": 0.5253267973856209
+   },
+   "swiftShip": {
+    "n": 1339,
+    "win_rate": 0.5817774458551157
+   },
+   "indomShip": {
+    "n": 1273,
+    "win_rate": 0.5475255302435192
+   }
+  }
+ }
+}

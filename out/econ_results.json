@@ -1,0 +1,3281 @@
+{
+ "Q11": {
+  "income_rounds_1_14": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11
+  ],
+  "total_income_14": 126,
+  "cumulative_income": [
+   4,
+   9,
+   15,
+   22,
+   30,
+   39,
+   49,
+   60,
+   71,
+   82,
+   93,
+   104,
+   115,
+   126
+  ],
+  "income_formula": "min(3 + r, 11)",
+  "boss_round_income": 11,
+  "note": "第14回合为领袖轮，开战前仍有休整期与收入。"
+ },
+ "Q12": {
+  "max_level_by_round": [
+   {
+    "round": 1,
+    "income": 4,
+    "max_level": 1,
+    "cost": 0,
+    "path": [
+     1
+    ],
+    "spends": [
+     0
+    ]
+   },
+   {
+    "round": 2,
+    "income": 5,
+    "max_level": 2,
+    "cost": 4,
+    "path": [
+     1,
+     2
+    ],
+    "spends": [
+     0,
+     4
+    ]
+   },
+   {
+    "round": 3,
+    "income": 6,
+    "max_level": 2,
+    "cost": 3,
+    "path": [
+     1,
+     1,
+     2
+    ],
+    "spends": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "round": 4,
+    "income": 7,
+    "max_level": 3,
+    "cost": 11,
+    "path": [
+     1,
+     2,
+     2,
+     3
+    ],
+    "spends": [
+     0,
+     4,
+     0,
+     7
+    ]
+   },
+   {
+    "round": 5,
+    "income": 8,
+    "max_level": 3,
+    "cost": 10,
+    "path": [
+     1,
+     1,
+     1,
+     2,
+     3
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     2,
+     8
+    ]
+   },
+   {
+    "round": 6,
+    "income": 9,
+    "max_level": 3,
+    "cost": 8,
+    "path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "round": 7,
+    "income": 10,
+    "max_level": 4,
+    "cost": 20,
+    "path": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     2,
+     8,
+     0,
+     10
+    ]
+   },
+   {
+    "round": 8,
+    "income": 11,
+    "max_level": 4,
+    "cost": 18,
+    "path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     4
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     10
+    ]
+   },
+   {
+    "round": 9,
+    "income": 11,
+    "max_level": 5,
+    "cost": 31,
+    "path": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     2,
+     8,
+     0,
+     10,
+     0,
+     11
+    ]
+   },
+   {
+    "round": 10,
+    "income": 11,
+    "max_level": 5,
+    "cost": 29,
+    "path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     4,
+     4,
+     5
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     10,
+     0,
+     11
+    ]
+   },
+   {
+    "round": 11,
+    "income": 11,
+    "max_level": 5,
+    "cost": 28,
+    "path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     9,
+     0,
+     11
+    ]
+   },
+   {
+    "round": 12,
+    "income": 11,
+    "max_level": 6,
+    "cost": 42,
+    "path": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5,
+     6
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     2,
+     8,
+     0,
+     10,
+     0,
+     11,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "round": 13,
+    "income": 11,
+    "max_level": 6,
+    "cost": 40,
+    "path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5,
+     6
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     10,
+     0,
+     11,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "round": 14,
+    "income": 11,
+    "max_level": 6,
+    "cost": 39,
+    "path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5,
+     6
+    ],
+    "spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     9,
+     0,
+     11,
+     0,
+     0,
+     11
+    ]
+   }
+  ]
+ },
+ "Q13": {
+  "min_cost_by_target_and_deadline": {
+   "2": {
+    "2": {
+     "cost": 4,
+     "level_path": [
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      4
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 9,
+     "shopping_budget_to_R": 5
+    },
+    "3": {
+     "cost": 3,
+     "level_path": [
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      3
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 15,
+     "shopping_budget_to_R": 12
+    },
+    "4": {
+     "cost": 2,
+     "level_path": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 22,
+     "shopping_budget_to_R": 20
+    },
+    "5": {
+     "cost": 1,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 30,
+     "shopping_budget_to_R": 29
+    },
+    "6": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 39,
+     "shopping_budget_to_R": 39
+    },
+    "7": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 49,
+     "shopping_budget_to_R": 49
+    },
+    "8": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 60,
+     "shopping_budget_to_R": 60
+    },
+    "9": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 71,
+     "shopping_budget_to_R": 71
+    },
+    "10": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 82,
+     "shopping_budget_to_R": 82
+    },
+    "11": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 93,
+     "shopping_budget_to_R": 93
+    },
+    "12": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 104,
+     "shopping_budget_to_R": 104
+    },
+    "13": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 115,
+     "shopping_budget_to_R": 115
+    },
+    "14": {
+     "cost": 0,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_state": [
+      2,
+      0
+     ],
+     "total_income_to_R": 126,
+     "shopping_budget_to_R": 126
+    }
+   },
+   "3": {
+    "4": {
+     "cost": 11,
+     "level_path": [
+      1,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      4,
+      0,
+      7
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 22,
+     "shopping_budget_to_R": 11
+    },
+    "5": {
+     "cost": 10,
+     "level_path": [
+      1,
+      1,
+      1,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      2,
+      8
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 30,
+     "shopping_budget_to_R": 20
+    },
+    "6": {
+     "cost": 8,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 39,
+     "shopping_budget_to_R": 31
+    },
+    "7": {
+     "cost": 8,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 49,
+     "shopping_budget_to_R": 41
+    },
+    "8": {
+     "cost": 7,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 60,
+     "shopping_budget_to_R": 53
+    },
+    "9": {
+     "cost": 6,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 71,
+     "shopping_budget_to_R": 65
+    },
+    "10": {
+     "cost": 5,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 82,
+     "shopping_budget_to_R": 77
+    },
+    "11": {
+     "cost": 4,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 93,
+     "shopping_budget_to_R": 89
+    },
+    "12": {
+     "cost": 3,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 104,
+     "shopping_budget_to_R": 101
+    },
+    "13": {
+     "cost": 2,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 115,
+     "shopping_budget_to_R": 113
+    },
+    "14": {
+     "cost": 1,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "final_state": [
+      3,
+      0
+     ],
+     "total_income_to_R": 126,
+     "shopping_budget_to_R": 125
+    }
+   },
+   "4": {
+    "7": {
+     "cost": 20,
+     "level_path": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      2,
+      8,
+      0,
+      10
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 49,
+     "shopping_budget_to_R": 29
+    },
+    "8": {
+     "cost": 18,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      10
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 60,
+     "shopping_budget_to_R": 42
+    },
+    "9": {
+     "cost": 17,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      9
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 71,
+     "shopping_budget_to_R": 54
+    },
+    "10": {
+     "cost": 16,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      8
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 82,
+     "shopping_budget_to_R": 66
+    },
+    "11": {
+     "cost": 15,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      7
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 93,
+     "shopping_budget_to_R": 78
+    },
+    "12": {
+     "cost": 14,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 104,
+     "shopping_budget_to_R": 90
+    },
+    "13": {
+     "cost": 13,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 115,
+     "shopping_budget_to_R": 102
+    },
+    "14": {
+     "cost": 12,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+     ],
+     "final_state": [
+      4,
+      0
+     ],
+     "total_income_to_R": 126,
+     "shopping_budget_to_R": 114
+    }
+   },
+   "5": {
+    "9": {
+     "cost": 31,
+     "level_path": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      2,
+      8,
+      0,
+      10,
+      0,
+      11
+     ],
+     "final_state": [
+      5,
+      0
+     ],
+     "total_income_to_R": 71,
+     "shopping_budget_to_R": 40
+    },
+    "10": {
+     "cost": 29,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      4,
+      4,
+      5
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      10,
+      0,
+      11
+     ],
+     "final_state": [
+      5,
+      0
+     ],
+     "total_income_to_R": 82,
+     "shopping_budget_to_R": 53
+    },
+    "11": {
+     "cost": 28,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      9,
+      0,
+      11
+     ],
+     "final_state": [
+      5,
+      0
+     ],
+     "total_income_to_R": 93,
+     "shopping_budget_to_R": 65
+    },
+    "12": {
+     "cost": 27,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      8,
+      0,
+      11
+     ],
+     "final_state": [
+      5,
+      0
+     ],
+     "total_income_to_R": 104,
+     "shopping_budget_to_R": 77
+    },
+    "13": {
+     "cost": 26,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      11
+     ],
+     "final_state": [
+      5,
+      0
+     ],
+     "total_income_to_R": 115,
+     "shopping_budget_to_R": 89
+    },
+    "14": {
+     "cost": 25,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      11
+     ],
+     "final_state": [
+      5,
+      0
+     ],
+     "total_income_to_R": 126,
+     "shopping_budget_to_R": 101
+    }
+   },
+   "6": {
+    "12": {
+     "cost": 42,
+     "level_path": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      2,
+      8,
+      0,
+      10,
+      0,
+      11,
+      0,
+      0,
+      11
+     ],
+     "final_state": [
+      6,
+      0
+     ],
+     "total_income_to_R": 104,
+     "shopping_budget_to_R": 62
+    },
+    "13": {
+     "cost": 40,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      10,
+      0,
+      11,
+      0,
+      0,
+      11
+     ],
+     "final_state": [
+      6,
+      0
+     ],
+     "total_income_to_R": 115,
+     "shopping_budget_to_R": 75
+    },
+    "14": {
+     "cost": 39,
+     "level_path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6
+     ],
+     "spends": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      9,
+      0,
+      11,
+      0,
+      0,
+      11
+     ],
+     "final_state": [
+      6,
+      0
+     ],
+     "total_income_to_R": 126,
+     "shopping_budget_to_R": 87
+    }
+   }
+  }
+ },
+ "Q14": {
+  "rush_L6_earliest_R12": {
+   "name": "rush_L6_earliest_R12",
+   "target": 6,
+   "deadline": 12,
+   "upgrade_cost": 42,
+   "shopping_budget_14": 84,
+   "level_path": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6
+   ],
+   "upgrade_spends": [
+    0,
+    4,
+    0,
+    0,
+    6,
+    0,
+    10,
+    0,
+    11,
+    0,
+    0,
+    11,
+    0,
+    0
+   ],
+   "rounds_at_level": {
+    "1": 1,
+    "2": 3,
+    "3": 2,
+    "4": 2,
+    "5": 3,
+    "6": 3
+   },
+   "slot_rounds": 63
+  },
+  "economy_L6_R14": {
+   "name": "economy_L6_R14",
+   "target": 6,
+   "deadline": 14,
+   "upgrade_cost": 39,
+   "shopping_budget_14": 87,
+   "level_path": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6
+   ],
+   "upgrade_spends": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    10,
+    0,
+    0,
+    10,
+    0,
+    0,
+    11
+   ],
+   "rounds_at_level": {
+    "1": 5,
+    "2": 0,
+    "3": 2,
+    "4": 3,
+    "5": 3,
+    "6": 1
+   },
+   "slot_rounds": 58
+  },
+  "L5_by_R9": {
+   "name": "L5_by_R9",
+   "target": 5,
+   "deadline": 9,
+   "upgrade_cost": 31,
+   "shopping_budget_14": 95,
+   "level_path": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "upgrade_spends": [
+    0,
+    4,
+    0,
+    0,
+    6,
+    0,
+    10,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rounds_at_level": {
+    "1": 1,
+    "2": 3,
+    "3": 2,
+    "4": 2,
+    "5": 6,
+    "6": 0
+   },
+   "slot_rounds": 63
+  },
+  "L5_by_R10": {
+   "name": "L5_by_R10",
+   "target": 5,
+   "deadline": 10,
+   "upgrade_cost": 29,
+   "shopping_budget_14": 97,
+   "level_path": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "upgrade_spends": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    10,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rounds_at_level": {
+    "1": 5,
+    "2": 0,
+    "3": 2,
+    "4": 2,
+    "5": 5,
+    "6": 0
+   },
+   "slot_rounds": 58
+  },
+  "L5_by_R12": {
+   "name": "L5_by_R12",
+   "target": 5,
+   "deadline": 12,
+   "upgrade_cost": 27,
+   "shopping_budget_14": 99,
+   "level_path": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5
+   ],
+   "upgrade_spends": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    10,
+    0,
+    0,
+    0,
+    9,
+    0,
+    0
+   ],
+   "rounds_at_level": {
+    "1": 5,
+    "2": 0,
+    "3": 2,
+    "4": 4,
+    "5": 3,
+    "6": 0
+   },
+   "slot_rounds": 58
+  },
+  "L4_by_R7": {
+   "name": "L4_by_R7",
+   "target": 4,
+   "deadline": 7,
+   "upgrade_cost": 20,
+   "shopping_budget_14": 106,
+   "level_path": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "upgrade_spends": [
+    0,
+    4,
+    0,
+    0,
+    6,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rounds_at_level": {
+    "1": 1,
+    "2": 3,
+    "3": 2,
+    "4": 8,
+    "5": 0,
+    "6": 0
+   },
+   "slot_rounds": 63
+  },
+  "L4_by_R9": {
+   "name": "L4_by_R9",
+   "target": 4,
+   "deadline": 9,
+   "upgrade_cost": 17,
+   "shopping_budget_14": 109,
+   "level_path": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "upgrade_spends": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rounds_at_level": {
+    "1": 5,
+    "2": 0,
+    "3": 3,
+    "4": 6,
+    "5": 0,
+    "6": 0
+   },
+   "slot_rounds": 57
+  },
+  "L3_by_R4": {
+   "name": "L3_by_R4",
+   "target": 3,
+   "deadline": 4,
+   "upgrade_cost": 11,
+   "shopping_budget_14": 115,
+   "level_path": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "upgrade_spends": [
+    0,
+    4,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rounds_at_level": {
+    "1": 1,
+    "2": 2,
+    "3": 11,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "slot_rounds": 55
+  },
+  "max_slot_rounds_policy": {
+   "final_level": 4,
+   "slot_rounds": 63,
+   "upgrade_cost": 20,
+   "level_path": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "upgrade_spends": [
+    0,
+    4,
+    0,
+    0,
+    6,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tier_exposure": 310.2446059457608
+  },
+  "min_cost_L6_policy": {
+   "final_level": 6,
+   "slot_rounds": 57,
+   "upgrade_cost": 39,
+   "level_path": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6
+   ],
+   "upgrade_spends": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    9,
+    0,
+    11,
+    0,
+    0,
+    11
+   ],
+   "tier_exposure": 286.0819765640173
+  }
+ },
+ "Q15": {
+  "n_final_pairs": 70,
+  "pareto_frontier": [
+   {
+    "final_level": 2,
+    "slot_rounds": 51,
+    "upgrade_cost": 0,
+    "level_path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "upgrade_spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 234.67741935483872
+   },
+   {
+    "final_level": 3,
+    "slot_rounds": 52,
+    "upgrade_cost": 1,
+    "level_path": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3
+    ],
+    "upgrade_spends": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 238.53688982327049
+   },
+   {
+    "final_level": 3,
+    "slot_rounds": 53,
+    "upgrade_cost": 2,
+    "level_path": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3
+    ],
+    "upgrade_spends": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 241.27882530714146
+   },
+   {
+    "final_level": 3,
+    "slot_rounds": 54,
+    "upgrade_cost": 3,
+    "level_path": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3
+    ],
+    "upgrade_spends": [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 244.02076079101244
+   },
+   {
+    "final_level": 3,
+    "slot_rounds": 55,
+    "upgrade_cost": 4,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 246.76269627488338
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 53,
+    "upgrade_cost": 12,
+    "level_path": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11
+    ],
+    "tier_exposure": 245.21490167449926
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 56,
+    "upgrade_cost": 13,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9
+    ],
+    "tier_exposure": 256.7933130797946
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 57,
+    "upgrade_cost": 14,
+    "level_path": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4,
+     4,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0
+    ],
+    "tier_exposure": 266.2898663138203
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 59,
+    "upgrade_cost": 15,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4,
+     4,
+     4,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 276.8273486334809
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 60,
+    "upgrade_cost": 17,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     11,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 285.74043045383127
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 61,
+    "upgrade_cost": 18,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 293.5359772896208
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 62,
+    "upgrade_cost": 19,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     4,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 301.3315241254104
+   },
+   {
+    "final_level": 4,
+    "slot_rounds": 63,
+    "upgrade_cost": 20,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     6,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tier_exposure": 310.2446059457608
+   },
+   {
+    "final_level": 5,
+    "slot_rounds": 59,
+    "upgrade_cost": 25,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4,
+     4,
+     4,
+     5
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     10
+    ],
+    "tier_exposure": 277.0466656831542
+   },
+   {
+    "final_level": 5,
+    "slot_rounds": 63,
+    "upgrade_cost": 26,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     6,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6
+    ],
+    "tier_exposure": 310.4639229954341
+   },
+   {
+    "final_level": 6,
+    "slot_rounds": 58,
+    "upgrade_cost": 39,
+    "level_path": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     6
+    ],
+    "upgrade_spends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     10,
+     0,
+     0,
+     10,
+     0,
+     0,
+     11
+    ],
+    "tier_exposure": 292.7599884152461
+   },
+   {
+    "final_level": 6,
+    "slot_rounds": 63,
+    "upgrade_cost": 40,
+    "level_path": [
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     6
+    ],
+    "upgrade_spends": [
+     0,
+     4,
+     0,
+     0,
+     6,
+     0,
+     10,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     11
+    ],
+    "tier_exposure": 311.5232771865195
+   }
+  ],
+  "max_slot_rounds_policy": {
+   "final_level": 4,
+   "slot_rounds": 63,
+   "upgrade_cost": 20,
+   "level_path": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "upgrade_spends": [
+    0,
+    4,
+    0,
+    0,
+    6,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tier_exposure": 310.2446059457608
+  },
+  "min_cost_L6_policy": {
+   "final_level": 6,
+   "slot_rounds": 57,
+   "upgrade_cost": 39,
+   "level_path": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6
+   ],
+   "upgrade_spends": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    9,
+    0,
+    11,
+    0,
+    0,
+    11
+   ],
+   "tier_exposure": 286.0819765640173
+  },
+  "min_cost_L5_policy": {
+   "final_level": 5,
+   "slot_rounds": 54,
+   "upgrade_cost": 25,
+   "level_path": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5
+   ],
+   "upgrade_spends": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    11
+   ],
+   "tier_exposure": 264.9885868192456
+  },
+  "note": "Pareto frontier over (upgrade cost min, final shop level max, cumulative shop slot-rounds max). 不存在单一最优升本路径；按目标选择。"
+ },
+ "Q16": {
+  "per_profile": {
+   "rush_L6_earliest_R12": {
+    "budget": 84,
+    "units_if_all_cost_2": 42.0,
+    "units_if_all_cost_3": 28.0,
+    "units_if_all_cost_4": 21.0,
+    "tier5_units_if_all_cost_4": 21.0,
+    "golden_triples_cost12": 7.0,
+    "golden_triples_cost9": 9.333333333333334,
+    "equipment_if_cost2": 42.0,
+    "refreshes_if_cost1": 84
+   },
+   "economy_L6_R14": {
+    "budget": 87,
+    "units_if_all_cost_2": 43.5,
+    "units_if_all_cost_3": 29.0,
+    "units_if_all_cost_4": 21.75,
+    "tier5_units_if_all_cost_4": 21.75,
+    "golden_triples_cost12": 7.25,
+    "golden_triples_cost9": 9.666666666666666,
+    "equipment_if_cost2": 43.5,
+    "refreshes_if_cost1": 87
+   },
+   "L5_by_R9": {
+    "budget": 95,
+    "units_if_all_cost_2": 47.5,
+    "units_if_all_cost_3": 31.666666666666668,
+    "units_if_all_cost_4": 23.75,
+    "tier5_units_if_all_cost_4": 23.75,
+    "golden_triples_cost12": 7.916666666666667,
+    "golden_triples_cost9": 10.555555555555555,
+    "equipment_if_cost2": 47.5,
+    "refreshes_if_cost1": 95
+   },
+   "L5_by_R10": {
+    "budget": 97,
+    "units_if_all_cost_2": 48.5,
+    "units_if_all_cost_3": 32.333333333333336,
+    "units_if_all_cost_4": 24.25,
+    "tier5_units_if_all_cost_4": 24.25,
+    "golden_triples_cost12": 8.083333333333334,
+    "golden_triples_cost9": 10.777777777777779,
+    "equipment_if_cost2": 48.5,
+    "refreshes_if_cost1": 97
+   },
+   "L5_by_R12": {
+    "budget": 99,
+    "units_if_all_cost_2": 49.5,
+    "units_if_all_cost_3": 33.0,
+    "units_if_all_cost_4": 24.75,
+    "tier5_units_if_all_cost_4": 24.75,
+    "golden_triples_cost12": 8.25,
+    "golden_triples_cost9": 11.0,
+    "equipment_if_cost2": 49.5,
+    "refreshes_if_cost1": 99
+   },
+   "L4_by_R7": {
+    "budget": 106,
+    "units_if_all_cost_2": 53.0,
+    "units_if_all_cost_3": 35.333333333333336,
+    "units_if_all_cost_4": 26.5,
+    "tier5_units_if_all_cost_4": 26.5,
+    "golden_triples_cost12": 8.833333333333334,
+    "golden_triples_cost9": 11.777777777777779,
+    "equipment_if_cost2": 53.0,
+    "refreshes_if_cost1": 106
+   },
+   "L4_by_R9": {
+    "budget": 109,
+    "units_if_all_cost_2": 54.5,
+    "units_if_all_cost_3": 36.333333333333336,
+    "units_if_all_cost_4": 27.25,
+    "tier5_units_if_all_cost_4": 27.25,
+    "golden_triples_cost12": 9.083333333333334,
+    "golden_triples_cost9": 12.11111111111111,
+    "equipment_if_cost2": 54.5,
+    "refreshes_if_cost1": 109
+   },
+   "L3_by_R4": {
+    "budget": 115,
+    "units_if_all_cost_2": 57.5,
+    "units_if_all_cost_3": 38.333333333333336,
+    "units_if_all_cost_4": 28.75,
+    "tier5_units_if_all_cost_4": 28.75,
+    "golden_triples_cost12": 9.583333333333334,
+    "golden_triples_cost9": 12.777777777777779,
+    "equipment_if_cost2": 57.5,
+    "refreshes_if_cost1": 115
+   },
+   "max_slot_rounds_policy": {
+    "budget": 106,
+    "units_if_all_cost_2": 53.0,
+    "units_if_all_cost_3": 35.333333333333336,
+    "units_if_all_cost_4": 26.5,
+    "tier5_units_if_all_cost_4": 26.5,
+    "golden_triples_cost12": 8.833333333333334,
+    "golden_triples_cost9": 11.777777777777779,
+    "equipment_if_cost2": 53.0,
+    "refreshes_if_cost1": 106
+   },
+   "min_cost_L6_policy": {
+    "budget": 87,
+    "units_if_all_cost_2": 43.5,
+    "units_if_all_cost_3": 29.0,
+    "units_if_all_cost_4": 21.75,
+    "tier5_units_if_all_cost_4": 21.75,
+    "golden_triples_cost12": 7.25,
+    "golden_triples_cost9": 9.666666666666666,
+    "equipment_if_cost2": 43.5,
+    "refreshes_if_cost1": 87
+   }
+  },
+  "note": "购物预算=14回合总收入126-升级总花费；未扣除刷新与装备，故为上限。"
+ },
+ "Q17": {
+  "精打细算玩偶(普通)": [
+   {
+    "buy_round": 1,
+    "remaining_pay_rounds": 13,
+    "net_gain_by_R14": 10,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 2,
+    "remaining_pay_rounds": 12,
+    "net_gain_by_R14": 9,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 3,
+    "remaining_pay_rounds": 11,
+    "net_gain_by_R14": 8,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 4,
+    "remaining_pay_rounds": 10,
+    "net_gain_by_R14": 7,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 5,
+    "remaining_pay_rounds": 9,
+    "net_gain_by_R14": 6,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 6,
+    "remaining_pay_rounds": 8,
+    "net_gain_by_R14": 5,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 7,
+    "remaining_pay_rounds": 7,
+    "net_gain_by_R14": 4,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 8,
+    "remaining_pay_rounds": 6,
+    "net_gain_by_R14": 3,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 9,
+    "remaining_pay_rounds": 5,
+    "net_gain_by_R14": 2,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 10,
+    "remaining_pay_rounds": 4,
+    "net_gain_by_R14": 1,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 11,
+    "remaining_pay_rounds": 3,
+    "net_gain_by_R14": 0,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 12,
+    "remaining_pay_rounds": 2,
+    "net_gain_by_R14": -1,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 13,
+    "remaining_pay_rounds": 1,
+    "net_gain_by_R14": -2,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 14,
+    "remaining_pay_rounds": 0,
+    "net_gain_by_R14": -3,
+    "payback_rounds": 3
+   }
+  ],
+  "精打细算玩偶(进阶)": [
+   {
+    "buy_round": 1,
+    "remaining_pay_rounds": 13,
+    "net_gain_by_R14": 20,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 2,
+    "remaining_pay_rounds": 12,
+    "net_gain_by_R14": 18,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 3,
+    "remaining_pay_rounds": 11,
+    "net_gain_by_R14": 16,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 4,
+    "remaining_pay_rounds": 10,
+    "net_gain_by_R14": 14,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 5,
+    "remaining_pay_rounds": 9,
+    "net_gain_by_R14": 12,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 6,
+    "remaining_pay_rounds": 8,
+    "net_gain_by_R14": 10,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 7,
+    "remaining_pay_rounds": 7,
+    "net_gain_by_R14": 8,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 8,
+    "remaining_pay_rounds": 6,
+    "net_gain_by_R14": 6,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 9,
+    "remaining_pay_rounds": 5,
+    "net_gain_by_R14": 4,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 10,
+    "remaining_pay_rounds": 4,
+    "net_gain_by_R14": 2,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 11,
+    "remaining_pay_rounds": 3,
+    "net_gain_by_R14": 0,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 12,
+    "remaining_pay_rounds": 2,
+    "net_gain_by_R14": -2,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 13,
+    "remaining_pay_rounds": 1,
+    "net_gain_by_R14": -4,
+    "payback_rounds": 3
+   },
+   {
+    "buy_round": 14,
+    "remaining_pay_rounds": 0,
+    "net_gain_by_R14": -6,
+    "payback_rounds": 3
+   }
+  ],
+  "骑士储蓄罐(平均3.5)": {
+   "note": "一次性随机1~6资金，期望3.5，价格3 -> 期望净收益+0.5，且无回报周期；仅前期强。"
+  },
+  "内部货源(天空盒)": {
+   "saving_per_round": 1,
+   "max_saving_14": 14,
+   "break_even_if_buy_one_item_per_round_from_R1": "即时(0成本指令)"
+  },
+  "天空盒(策略)": {
+   "note": "同上：每回合首件装备-1，13-14回合最高省13-14金；若每回合都买装备。"
+  }
+ },
+ "Q18": {
+  "mechanism": "每回合剩余资金可继承；回合结束时余额>=5则下回合额外+1。",
+  "max_extra_interest": 12,
+  "max_interest_case": "R1收入4留4(<5) + R2收入5 => 余额9>=5；R3..R14共12次+1。",
+  "principal_required": 5,
+  "payback_if_lock_5_gold": "若不锁定这5金用于当回合购物，+1/回合需要5回合回本；但本金可在之后花掉，锁定成本只是时间价值。",
+  "spend_rule": "若某回合把余额花到<5，则失去该回合结算的+1利息。"
+ },
+ "Q19": {
+  "small_justin": {
+   "rule": "每回合可用时使用；获得X~U{1..6}资金，冷却X回合。",
+   "if_next_round_r_plus_X": {
+    "expected_gold_14": 15.667640513269642,
+    "expected_uses": 4.47646871807704
+   },
+   "if_next_round_r_plus_X_plus_1": {
+    "expected_gold_14": 12.518786436899862,
+    "expected_uses": 3.5767961248285327
+   },
+   "note": "无直接成本，期望总金币约10-12；前期到账越早价值越高。"
+  }
+ }
+}

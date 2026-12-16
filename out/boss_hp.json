@@ -1,0 +1,857 @@
+{
+ "single_ladder": {
+  "1": {
+   "胄": {
+    "normal": 312048,
+    "hidden": null
+   },
+   "铳": {
+    "normal": 145800,
+    "hidden": null
+   },
+   "管": {
+    "normal": 317520,
+    "hidden": null
+   },
+   "昆图斯": {
+    "normal": 314640,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 279720,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 319968,
+    "hidden": null
+   },
+   "械": {
+    "normal": 191520,
+    "hidden": null
+   },
+   "茧": {
+    "normal": 298800,
+    "hidden": null
+   },
+   "鳍": {
+    "normal": 166320,
+    "hidden": null
+   },
+   "矩兽": {
+    "normal": 119340,
+    "hidden": null
+   }
+  },
+  "2": {
+   "胄": {
+    "normal": 416064,
+    "hidden": null
+   },
+   "铳": {
+    "normal": 194400,
+    "hidden": null
+   },
+   "管": {
+    "normal": 423360,
+    "hidden": null
+   },
+   "昆图斯": {
+    "normal": 419520,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 372960,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 426624,
+    "hidden": null
+   },
+   "械": {
+    "normal": 255360,
+    "hidden": null
+   },
+   "茧": {
+    "normal": 398400,
+    "hidden": null
+   },
+   "鳍": {
+    "normal": 221760,
+    "hidden": null
+   },
+   "矩兽": {
+    "normal": 159120,
+    "hidden": null
+   }
+  },
+  "3": {
+   "胄": {
+    "normal": 520080,
+    "hidden": null
+   },
+   "铳": {
+    "normal": 243000,
+    "hidden": null
+   },
+   "管": {
+    "normal": 529200,
+    "hidden": null
+   },
+   "昆图斯": {
+    "normal": 524400,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 466200,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 533280,
+    "hidden": null
+   },
+   "械": {
+    "normal": 319200,
+    "hidden": null
+   },
+   "茧": {
+    "normal": 498000,
+    "hidden": null
+   },
+   "鳍": {
+    "normal": 277200,
+    "hidden": null
+   },
+   "矩兽": {
+    "normal": 198900,
+    "hidden": null
+   }
+  },
+  "4": {
+   "胄": {
+    "normal": 624096,
+    "hidden": null
+   },
+   "铳": {
+    "normal": 291600,
+    "hidden": null
+   },
+   "管": {
+    "normal": 635040,
+    "hidden": null
+   },
+   "昆图斯": {
+    "normal": 629280,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 559440,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 639936,
+    "hidden": null
+   },
+   "械": {
+    "normal": 383040,
+    "hidden": null
+   },
+   "茧": {
+    "normal": 597600,
+    "hidden": null
+   },
+   "鳍": {
+    "normal": 332640,
+    "hidden": null
+   },
+   "矩兽": {
+    "normal": 238680,
+    "hidden": null
+   }
+  },
+  "5": {
+   "胄": {
+    "normal": 728112,
+    "hidden": 1206576
+   },
+   "铳": {
+    "normal": 340200,
+    "hidden": 904176
+   },
+   "管": {
+    "normal": 740880,
+    "hidden": 1576848
+   },
+   "昆图斯": {
+    "normal": 734160,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 652680,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 746592,
+    "hidden": null
+   },
+   "械": {
+    "normal": 446880,
+    "hidden": 921690
+   },
+   "茧": {
+    "normal": 697200,
+    "hidden": 1192212
+   },
+   "鳍": {
+    "normal": 388080,
+    "hidden": 918050
+   },
+   "矩兽": {
+    "normal": 278460,
+    "hidden": null
+   }
+  },
+  "6": {
+   "胄": {
+    "normal": 832128,
+    "hidden": 1378944
+   },
+   "铳": {
+    "normal": 388800,
+    "hidden": 1033344
+   },
+   "管": {
+    "normal": 846720,
+    "hidden": 1802112
+   },
+   "昆图斯": {
+    "normal": 839040,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 745920,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 853248,
+    "hidden": null
+   },
+   "械": {
+    "normal": 510720,
+    "hidden": 1053360
+   },
+   "茧": {
+    "normal": 796800,
+    "hidden": 1362528
+   },
+   "鳍": {
+    "normal": 443520,
+    "hidden": 1049200
+   },
+   "矩兽": {
+    "normal": 318240,
+    "hidden": null
+   }
+  },
+  "7": {
+   "胄": {
+    "normal": 936144,
+    "hidden": 1551312
+   },
+   "铳": {
+    "normal": 437400,
+    "hidden": 1162512
+   },
+   "管": {
+    "normal": 952560,
+    "hidden": 2027376
+   },
+   "昆图斯": {
+    "normal": 943920,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 839160,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 959904,
+    "hidden": null
+   },
+   "械": {
+    "normal": 574560,
+    "hidden": 1185030
+   },
+   "茧": {
+    "normal": 896400,
+    "hidden": 1532844
+   },
+   "鳍": {
+    "normal": 498960,
+    "hidden": 1180350
+   },
+   "矩兽": {
+    "normal": 358020,
+    "hidden": null
+   }
+  },
+  "8": {
+   "胄": {
+    "normal": 1040160,
+    "hidden": 1723680
+   },
+   "铳": {
+    "normal": 486000,
+    "hidden": 1291680
+   },
+   "管": {
+    "normal": 1058400,
+    "hidden": 2252640
+   },
+   "昆图斯": {
+    "normal": 1048800,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 932400,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 1066560,
+    "hidden": null
+   },
+   "械": {
+    "normal": 638400,
+    "hidden": 1316700
+   },
+   "茧": {
+    "normal": 996000,
+    "hidden": 1703160
+   },
+   "鳍": {
+    "normal": 554400,
+    "hidden": 1311500
+   },
+   "矩兽": {
+    "normal": 397800,
+    "hidden": null
+   }
+  },
+  "9": {
+   "胄": {
+    "normal": 1300200,
+    "hidden": 2154600
+   },
+   "铳": {
+    "normal": 607500,
+    "hidden": 1614600
+   },
+   "管": {
+    "normal": 1323000,
+    "hidden": 2815800
+   },
+   "昆图斯": {
+    "normal": 1311000,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 1165500,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 1333200,
+    "hidden": null
+   },
+   "械": {
+    "normal": 798000,
+    "hidden": 1645875
+   },
+   "茧": {
+    "normal": 1245000,
+    "hidden": 2128950
+   },
+   "鳍": {
+    "normal": 693000,
+    "hidden": 1639375
+   },
+   "矩兽": {
+    "normal": 497250,
+    "hidden": null
+   }
+  },
+  "10": {
+   "胄": {
+    "normal": 1560240,
+    "hidden": 2585520
+   },
+   "铳": {
+    "normal": 729000,
+    "hidden": 1937520
+   },
+   "管": {
+    "normal": 1587600,
+    "hidden": 3378960
+   },
+   "昆图斯": {
+    "normal": 1573200,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 1398600,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 1599840,
+    "hidden": null
+   },
+   "械": {
+    "normal": 957600,
+    "hidden": 1975050
+   },
+   "茧": {
+    "normal": 1494000,
+    "hidden": 2554740
+   },
+   "鳍": {
+    "normal": 831600,
+    "hidden": 1967250
+   },
+   "矩兽": {
+    "normal": 596700,
+    "hidden": null
+   }
+  },
+  "11": {
+   "胄": {
+    "normal": 1820280,
+    "hidden": 3016440
+   },
+   "铳": {
+    "normal": 850500,
+    "hidden": 2260440
+   },
+   "管": {
+    "normal": 1852200,
+    "hidden": 3942120
+   },
+   "昆图斯": {
+    "normal": 1835400,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 1631700,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 1866480,
+    "hidden": null
+   },
+   "械": {
+    "normal": 1117200,
+    "hidden": 2304225
+   },
+   "茧": {
+    "normal": 1743000,
+    "hidden": 2980530
+   },
+   "鳍": {
+    "normal": 970200,
+    "hidden": 2295125
+   },
+   "矩兽": {
+    "normal": 696150,
+    "hidden": null
+   }
+  },
+  "12": {
+   "胄": {
+    "normal": 2080320,
+    "hidden": 3447360
+   },
+   "铳": {
+    "normal": 972000,
+    "hidden": 2583360
+   },
+   "管": {
+    "normal": 2116800,
+    "hidden": 4505280
+   },
+   "昆图斯": {
+    "normal": 2097600,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 1864800,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 2133120,
+    "hidden": null
+   },
+   "械": {
+    "normal": 1276800,
+    "hidden": 2633400
+   },
+   "茧": {
+    "normal": 1992000,
+    "hidden": 3406320
+   },
+   "鳍": {
+    "normal": 1108800,
+    "hidden": 2623000
+   },
+   "矩兽": {
+    "normal": 795600,
+    "hidden": null
+   }
+  },
+  "13": {
+   "胄": {
+    "normal": 2340360,
+    "hidden": 3878280
+   },
+   "铳": {
+    "normal": 1093500,
+    "hidden": 2906280
+   },
+   "管": {
+    "normal": 2381400,
+    "hidden": 5068440
+   },
+   "昆图斯": {
+    "normal": 2359800,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 2097900,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 2399760,
+    "hidden": null
+   },
+   "械": {
+    "normal": 1436400,
+    "hidden": 2962575
+   },
+   "茧": {
+    "normal": 2241000,
+    "hidden": 3832110
+   },
+   "鳍": {
+    "normal": 1247400,
+    "hidden": 2950875
+   },
+   "矩兽": {
+    "normal": 895050,
+    "hidden": null
+   }
+  },
+  "14": {
+   "胄": {
+    "normal": 2600400,
+    "hidden": 4309200
+   },
+   "铳": {
+    "normal": 1215000,
+    "hidden": 3229200
+   },
+   "管": {
+    "normal": 2646000,
+    "hidden": 5631600
+   },
+   "昆图斯": {
+    "normal": 2622000,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 2331000,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 2666400,
+    "hidden": null
+   },
+   "械": {
+    "normal": 1596000,
+    "hidden": 3291750
+   },
+   "茧": {
+    "normal": 2490000,
+    "hidden": 4257900
+   },
+   "鳍": {
+    "normal": 1386000,
+    "hidden": 3278750
+   },
+   "矩兽": {
+    "normal": 994500,
+    "hidden": null
+   }
+  },
+  "15": {
+   "胄": {
+    "normal": 2889333,
+    "hidden": 4788000
+   },
+   "铳": {
+    "normal": 1350000,
+    "hidden": 3588000
+   },
+   "管": {
+    "normal": 2940000,
+    "hidden": 6257333
+   },
+   "昆图斯": {
+    "normal": 2913333,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 2590000,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 2962667,
+    "hidden": null
+   },
+   "械": {
+    "normal": 1773333,
+    "hidden": 3657500
+   },
+   "茧": {
+    "normal": 2766667,
+    "hidden": 4731000
+   },
+   "鳍": {
+    "normal": 1540000,
+    "hidden": 3643056
+   },
+   "矩兽": {
+    "normal": 1105000,
+    "hidden": null
+   }
+  },
+  "16": {
+   "胄": {
+    "normal": 3178267,
+    "hidden": 5266800
+   },
+   "铳": {
+    "normal": 1485000,
+    "hidden": 3946800
+   },
+   "管": {
+    "normal": 3234000,
+    "hidden": 6883067
+   },
+   "昆图斯": {
+    "normal": 3204667,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 2849000,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 3258933,
+    "hidden": null
+   },
+   "械": {
+    "normal": 1950667,
+    "hidden": 4023250
+   },
+   "茧": {
+    "normal": 3043333,
+    "hidden": 5204100
+   },
+   "鳍": {
+    "normal": 1694000,
+    "hidden": 4007361
+   },
+   "矩兽": {
+    "normal": 1215500,
+    "hidden": null
+   }
+  },
+  "17": {
+   "胄": {
+    "normal": 3467200,
+    "hidden": 5745600
+   },
+   "铳": {
+    "normal": 1620000,
+    "hidden": 4305600
+   },
+   "管": {
+    "normal": 3528000,
+    "hidden": 7508800
+   },
+   "昆图斯": {
+    "normal": 3496000,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 3108000,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 3555200,
+    "hidden": null
+   },
+   "械": {
+    "normal": 2128000,
+    "hidden": 4389000
+   },
+   "茧": {
+    "normal": 3320000,
+    "hidden": 5677200
+   },
+   "鳍": {
+    "normal": 1848000,
+    "hidden": 4371667
+   },
+   "矩兽": {
+    "normal": 1326000,
+    "hidden": null
+   }
+  },
+  "18": {
+   "胄": {
+    "normal": 3756133,
+    "hidden": 6224400
+   },
+   "铳": {
+    "normal": 1755000,
+    "hidden": 4664400
+   },
+   "管": {
+    "normal": 3822000,
+    "hidden": 8134533
+   },
+   "昆图斯": {
+    "normal": 3787333,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 3367000,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 3851467,
+    "hidden": null
+   },
+   "械": {
+    "normal": 2305333,
+    "hidden": 4754750
+   },
+   "茧": {
+    "normal": 3596667,
+    "hidden": 6150300
+   },
+   "鳍": {
+    "normal": 2002000,
+    "hidden": 4735972
+   },
+   "矩兽": {
+    "normal": 1436500,
+    "hidden": null
+   }
+  },
+  "19": {
+   "胄": {
+    "normal": 4045067,
+    "hidden": 6703200
+   },
+   "铳": {
+    "normal": 1890000,
+    "hidden": 5023200
+   },
+   "管": {
+    "normal": 4116000,
+    "hidden": 8760267
+   },
+   "昆图斯": {
+    "normal": 4078667,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 3626000,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 4147733,
+    "hidden": null
+   },
+   "械": {
+    "normal": 2482667,
+    "hidden": 5120500
+   },
+   "茧": {
+    "normal": 3873333,
+    "hidden": 6623400
+   },
+   "鳍": {
+    "normal": 2156000,
+    "hidden": 5100278
+   },
+   "矩兽": {
+    "normal": 1547000,
+    "hidden": null
+   }
+  },
+  "20": {
+   "胄": {
+    "normal": 4334000,
+    "hidden": 7182000
+   },
+   "铳": {
+    "normal": 2025000,
+    "hidden": 5382000
+   },
+   "管": {
+    "normal": 4410000,
+    "hidden": 9386000
+   },
+   "昆图斯": {
+    "normal": 4370000,
+    "hidden": null
+   },
+   "阿利斯泰尔": {
+    "normal": 3885000,
+    "hidden": null
+   },
+   "萨米": {
+    "normal": 4444000,
+    "hidden": null
+   },
+   "械": {
+    "normal": 2660000,
+    "hidden": 5486250
+   },
+   "茧": {
+    "normal": 4150000,
+    "hidden": 7096500
+   },
+   "鳍": {
+    "normal": 2310000,
+    "hidden": 5464583
+   },
+   "矩兽": {
+    "normal": 1657500,
+    "hidden": null
+   }
+  }
+ },
+ "multi": {},
+ "boss_order": [
+  "胄",
+  "铳",
+  "管",
+  "昆图斯",
+  "阿利斯泰尔",
+  "萨米",
+  "械",
+  "茧",
+  "鳍",
+  "矩兽"
+ ]
+}
